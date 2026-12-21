@@ -1,0 +1,3247 @@
+[
+  {
+    "id": "sb-001-01",
+    "title": "Artichoke Heart Dip",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 1,
+    "pdf_page": 1,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "appetizer"],
+    "ingredients": [
+      "2 cans artichoke hearts, drained and chopped",
+      "1 cup mayonnaise",
+      "3/4 cup Parmesan cheese",
+      "1 tsp garlic powder"
+    ],
+    "instructions": [
+      "Stir together and pour into ovenproof dish sprayed with PAM. Bake at 350°F until brown on top, about 30 minutes. Serve with crackers of your choice."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-002-01",
+    "title": "Apple Christmas Crunch Dip",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 2,
+    "pdf_page": 2,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "appetizer", "verify", "incomplete-directions"],
+    "ingredients": [
+      "1 package (8 oz) cream cheese, softened",
+      "1/2 cup brown sugar",
+      "1/4 cup white sugar",
+      "1 tbsp vanilla",
+      "3/4 cup brickle chips"
+    ],
+    "instructions": [],
+    "notes": "No directions recorded. (verify) Brown sugar fraction slightly unclear."
+  },
+  {
+    "id": "sb-003-01",
+    "title": "Daddy's Caramel Corn",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 3,
+    "pdf_page": 3,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["grain"],
+      "cooking_method": ["baked", "boiled"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "3 quarts popped corn",
+      "1/2 cup pecans",
+      "1/4 cup butter",
+      "1 cup brown sugar",
+      "1/4 cup light corn syrup",
+      "2 tbsp molasses",
+      "1/2 tsp salt",
+      "1/4 tsp baking soda",
+      "1 tsp vanilla"
+    ],
+    "instructions": [
+      "Combine popcorn and nuts in a large shallow buttered baking pan. Melt butter in a large saucepan.",
+      "Add sugar, corn syrup, molasses and salt",
+      "bring to boil. Reduce to low and boil 5 minutes without stirring. Remove from heat and stir in soda and vanilla.",
+      "Pour syrup over popcorn mixture and stir until evenly coated. Bake at 300°F for 30 minutes, stirring halfway. Cool and break into pieces. Store in sealed container."
+    ],
+    "notes": "Very versatile; can use more popcorn or add Chex mix and peanuts."
+  },
+  {
+    "id": "sb-004-01",
+    "title": "Santa Fe Dip",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 4,
+    "pdf_page": 4,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["legume", "grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "1 can black beans",
+      "1 can white shoepeg corn",
+      "3 green onions with tops",
+      "1/2 green pepper",
+      "1/2 red pepper",
+      "2 fresh tomatoes",
+      "1 avocado",
+      "1/4 bunch cilantro, to taste",
+      "1 small can chopped ripe olives",
+      "3 lemons"
+    ],
+    "instructions": [
+      "Drain and rinse beans and corn.",
+      "Chop onions, peppers, tomatoes, avocado and cilantro very small. Add olives.",
+      "Squeeze lemon juice over top and mix well."
+    ],
+    "notes": "From Laura."
+  },
+  {
+    "id": "sb-005-01",
+    "title": "Tabola",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 5,
+    "pdf_page": 5,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "salad", "verify"],
+    "ingredients": [
+      "10 tomatoes, chopped",
+      "Juice of 5 lemons",
+      "1 & 1/2 cups cracked wheat",
+      "2 large green peppers, chopped",
+      "1 large bunch parsley, snipped",
+      "2 bunches green onions",
+      "1/2 cup salad oil",
+      "2 cucumbers, chopped fine"
+    ],
+    "instructions": ["Put tomatoes in last."],
+    "notes": "See PDF page 45 for clearer binder copy. (verify) Parsley amount inferred from clearer duplicate."
+  },
+  {
+    "id": "sb-006-01",
+    "title": "Sweet Fire Pecan Ball",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 6,
+    "pdf_page": 6,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese", "vegetable", "fruit"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "2 tbsp jalapenos, chopped and drained",
+      "1/4 cup chopped green onions",
+      "1 tsp garlic powder",
+      "1 small can crushed pineapple",
+      "8 oz block cream cheese",
+      "Chopped pecans to coat ball"
+    ],
+    "instructions": [
+      "Mix first 5 ingredients and shape into a ball.",
+      "Roll cheese ball in pecans and chill until serving."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-007-01",
+    "title": "Santa Fe Dip",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 7,
+    "pdf_page": 7,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["legume", "grain", "vegetable"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "3 lemons",
+      "1 can black beans",
+      "1 can shoepeg corn",
+      "3 green onions with tops",
+      "1/2 green pepper",
+      "1/2 red pepper",
+      "2 fresh tomatoes",
+      "1 avocado",
+      "1/4 bunch cilantro to taste",
+      "1 small can ripe olives, chopped"
+    ],
+    "instructions": [
+      "Drain and rinse beans and corn.",
+      "Chop vegetables very small.",
+      "Mix well and squeeze juice of 3 lemons over top. Chill."
+    ],
+    "notes": "Laura. Same recipe as PDF page 4, copied into binder."
+  },
+  {
+    "id": "sb-008-01",
+    "title": "Cheese Balls",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 8,
+    "pdf_page": 8,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese", "grain", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "1 cup shredded sharp cheese",
+      "1/4 cup butter",
+      "3/4 cup flour",
+      "1/8 tsp salt",
+      "1/2 tsp pepper",
+      "Pimento-stuffed olives"
+    ],
+    "instructions": [
+      "Mix together and wrap around pimento-stuffed olives.",
+      "Bake at 400°F for 12–15 minutes."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-009-01",
+    "title": "Parsley and Bacon Sandwiches",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 9,
+    "pdf_page": 9,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["pork", "grain"],
+      "cooking_method": ["fried"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "White bread",
+      "Parsley",
+      "Hellmann's mayonnaise",
+      "2–3 lbs bacon, cooked, drained and crumbled",
+      "1 tsp garlic powder",
+      "1 stick butter"
+    ],
+    "instructions": [
+      "Cut crusts from bread. Spread one side with chopped parsley mixed with mayonnaise so it looks green.",
+      "Fry bacon very crisp, blend until quite small. Mix with garlic powder and soft butter. Spread on other side of bread. Cut in triangles."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-010-01",
+    "title": "Pimento Cheese",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 10,
+    "pdf_page": 10,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["egg", "cheese", "vegetable"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "2 lbs sharp cheddar cheese, grated",
+      "3 hard-boiled eggs, grated",
+      "1 large white onion",
+      "2 jars chopped pimento",
+      "1 pint Hellmann's mayonnaise",
+      "3 tbsp wet mustard",
+      "3 tbsp Worcestershire sauce",
+      "2 tsp salt",
+      "1 & 1/2 tsp pepper",
+      "1 & 1/2 tsp celery salt",
+      "1 & 1/2 tsp paprika",
+      "1 & 1/2 tsp garlic salt"
+    ],
+    "instructions": ["Mix all ingredients and chill before serving."],
+    "notes": ""
+  },
+  {
+    "id": "sb-011-01",
+    "title": "Swiss Cheese Dip",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 11,
+    "pdf_page": 11,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese", "vegetable"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "appetizer", "incomplete-directions"],
+    "ingredients": [
+      "3 cups shredded Swiss cheese",
+      "1 cup real mayonnaise",
+      "1 bunch chopped green onion"
+    ],
+    "instructions": [],
+    "notes": "No directions recorded."
+  },
+  {
+    "id": "sb-012-01",
+    "title": "Raspberry Chipotle Cream Cheese Appetizer",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 12,
+    "pdf_page": 12,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese", "vegetable", "fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "appetizer", "verify"],
+    "ingredients": [
+      "1 block cream cheese",
+      "1/3 bottle raspberry chipotle sauce (New Canaan or Fischer brand)",
+      "1 can mandarin oranges, drained",
+      "2 tbsp purple onion, finely chopped",
+      "Juice of 1 lime",
+      "1 tbsp cilantro, chopped"
+    ],
+    "instructions": [
+      "Stir together last 4 ingredients (marinate if you have time). Pour over cream cheese. Serve with bland crackers."
+    ],
+    "notes": "(verify) Directions omit when to add chipotle sauce."
+  },
+  {
+    "id": "sb-013-01",
+    "title": "Red Bell Pepper & Ancho Chili Jam Spread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 13,
+    "pdf_page": 13,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["pork", "cheese", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "appetizer"],
+    "ingredients": [
+      "1 (8 oz) cream cheese",
+      "1/3 jar Earth & Vine red pepper jam",
+      "4 slices crisp bacon",
+      "1 tbsp minced green onion"
+    ],
+    "instructions": ["Blend well, saving 1 slice bacon to crumble on top."],
+    "notes": "Great spread for crackers, a little spicy and sweet."
+  },
+  {
+    "id": "sb-014-01",
+    "title": "Fruity Chicken Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 14,
+    "pdf_page": 14,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "grain", "vegetable", "fruit"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "salad"],
+    "ingredients": [
+      "1 (15 & 1/4 oz) can pineapple tidbits, undrained",
+      "4 cups chopped cooked chicken",
+      "1 (11 oz) can mandarin oranges",
+      "1 (8 oz) can sliced water chestnuts, drained",
+      "1 (2 & 1/2 oz) package sliced almonds, toasted",
+      "1 cup chopped celery",
+      "1 cup seedless grapes, halved",
+      "1 & 1/2 cups mayonnaise",
+      "1 tbsp soy sauce",
+      "1 tsp curry powder",
+      "1 (3 oz) can chow mein noodles",
+      "Lettuce leaves, optional"
+    ],
+    "instructions": [
+      "Drain pineapple, reserving 2 tbsp juice. Combine pineapple and next 6 ingredients and mix well.",
+      "Combine reserved juice, mayonnaise, soy sauce and curry powder. Stir well and add to chicken mixture.",
+      "Chill. Stir in noodles just before serving. Serve on lettuce leaves."
+    ],
+    "notes": "Duplicate scan on PDF page 15.",
+    "pdf_pages": [14, 15],
+    "yield": "8 servings"
+  },
+  {
+    "id": "sb-016-01",
+    "title": "Tomato Cream Cheese Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 16,
+    "pdf_page": 16,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["cheese", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "2 cans chopped tomatoes with basil",
+      "8 oz package cream cheese"
+    ],
+    "instructions": [
+      "Heat tomatoes and blend. Add cream cheese and heat through."
+    ],
+    "notes": "Title inferred from untitled handwritten note."
+  },
+  {
+    "id": "sb-016-02",
+    "title": "Sharlie's Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 16,
+    "pdf_page": 16,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["poultry", "cheese", "vegetable"],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["handwritten", "soup", "verify"],
+    "ingredients": [
+      "4 large chicken bouillon cubes",
+      "6 cups water",
+      "6 zucchini or squash, unpeeled",
+      "2 carrots",
+      "1 medium onion",
+      "8 oz package cream cheese"
+    ],
+    "instructions": [
+      "Boil water with bouillon. Cook vegetables 15 minutes. Add cream cheese."
+    ],
+    "notes": "(verify) Name and bouillon abbreviation. Similar recipe on PDF page 47."
+  },
+  {
+    "id": "sb-017-01",
+    "title": "Chicken Salad Supreme",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 17,
+    "pdf_page": 17,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "vegetable", "fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "handwritten", "salad"],
+    "ingredients": [
+      "2 & 1/2 cups cooked chicken, cubed (crossed out)",
+      "1 cup chopped celery",
+      "1 cup sliced white grapes",
+      "1/2 cup slivered almonds",
+      "2 tbsp minced parsley (crossed out)",
+      "1 tsp salt",
+      "1 cup mayonnaise",
+      "1/2 cup whipping cream, whipped",
+      "Lettuce leaves and sliced olives"
+    ],
+    "instructions": ["Combine and serve on lettuce leaf with sliced olives."],
+    "notes": "Ann Stowe. Chicken and parsley crossed out in this copy. Unaltered copy on PDF page 21."
+  },
+  {
+    "id": "sb-018-01",
+    "title": "Romaine and Ramen Salad with Dressing",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 18,
+    "pdf_page": 18,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "salad", "verify"],
+    "ingredients": [
+      "Dressing: 1 cup oil",
+      "Dressing: 1/2 cup sugar",
+      "Dressing: 1/2 cup wine vinegar",
+      "Dressing: 4 tbsp soy sauce",
+      "Dressing: salt and pepper to taste",
+      "Salad: 1/2 cup walnuts",
+      "1 package ramen noodles",
+      "4 tbsp butter",
+      "Romaine",
+      "Fresh green onions",
+      "Broccoli",
+      "Chicken, optional"
+    ],
+    "instructions": [
+      "Brown walnuts and ramen noodles in butter in skillet.",
+      "Serve with romaine, green onions and broccoli, with chicken or plain."
+    ],
+    "notes": "(verify) Walnut amount appears to be 1/2."
+  },
+  {
+    "id": "sb-019-01",
+    "title": "Millionaire Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 19,
+    "pdf_page": 19,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["egg", "fruit"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "2 eggs, slightly beaten",
+      "1/4 cup lemon juice",
+      "1/4 cup plus 1 & 1/2 tsp sugar",
+      "2 tbsp margarine",
+      "1/2 lb miniature marshmallows",
+      "1 tbsp lemon juice",
+      "3 large bananas, sliced",
+      "1 (13 & 1/2 oz) can pineapple chunks, drained",
+      "1 No. 303 can Royal Anne cherries, seeded and drained",
+      "1/4 lb chopped pecans",
+      "1 cup whipping cream, whipped"
+    ],
+    "instructions": [
+      "Place eggs in 2-quart saucepan. Add 1/4 cup lemon juice, sugar, margarine and marshmallows. Cook on medium heat, stirring constantly until marshmallows dissolve. Cool.",
+      "Sprinkle 1 tbsp lemon juice over banana slices. Add bananas, pineapple, cherries and pecans to cooked mixture. Fold in whipped cream and pour into 3 & 1/2-quart ring mold.",
+      "Refrigerate at least 12 hours before serving."
+    ],
+    "notes": "Good as salad or dessert; can also fill angel food cake."
+  },
+  {
+    "id": "sb-020-01",
+    "title": "Bacon Broccoli Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 20,
+    "pdf_page": 20,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["pork", "vegetable"],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "2 lbs fresh broccoli",
+      "1/2 lb sliced bacon",
+      "1/4 cup chopped onion",
+      "2 tbsp sugar",
+      "2 tbsp vinegar",
+      "2 tbsp water",
+      "1/2 tsp salt",
+      "1/8 tsp pepper"
+    ],
+    "instructions": [
+      "Cut broccoli into florets, discard stems and place in bowl. Cut bacon in 1-inch pieces and cook covered over medium heat until crisp. Drain, reserving 2 tbsp drippings. Toss bacon with broccoli.",
+      "Cook onion in drippings until tender. Mix sugar, vinegar, water, salt and pepper and add to onion. Heat to boiling, reduce heat to low and cook 1 minute. Pour over bacon and broccoli. Toss and serve on lettuce."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-021-01",
+    "title": "Chicken Salad Supreme",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 21,
+    "pdf_page": 21,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "vegetable", "fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "handwritten", "salad", "verify"],
+    "ingredients": [
+      "2 & 1/2 cups cooked chicken, cubed",
+      "1 cup chopped celery",
+      "1 cup sliced white grapes",
+      "1/2 cup slivered almonds",
+      "2 tbsp minced parsley",
+      "1 tsp salt",
+      "1 cup mayonnaise",
+      "1/2 cup whipping cream, whipped",
+      "Lettuce leaves and sliced olives"
+    ],
+    "instructions": ["Combine and serve on lettuce leaf with sliced olives."],
+    "notes": "Ann Stowe. Handwritten note appears to say Linda's mom (verify). See PDF page 17 for altered copy."
+  },
+  {
+    "id": "sb-022-01",
+    "title": "Apple & Pecan Salad with Honey Poppy Seed Dressing",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 22,
+    "pdf_page": 22,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["cheese", "vegetable", "fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "Dressing: 1/2 cup Sue Bee Honey",
+      "2 tbsp poppy seeds",
+      "3/4 cup vegetable oil",
+      "1/2 cup cider vinegar",
+      "1/4 tsp pepper",
+      "1 head romaine, cut up",
+      "1 cup pecans",
+      "1 Fuji apple, diced",
+      "1/2 cup dried cranberries",
+      "6 oz feta, crumbled",
+      "1 small red onion, thinly sliced"
+    ],
+    "instructions": [
+      "Combine dressing ingredients in shaker bottle and mix. Toss dressing with salad just before serving."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-023-01",
+    "title": "Holiday Bazaar Chili",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 23,
+    "pdf_page": 23,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["beef", "legume", "vegetable"],
+      "cooking_method": ["simmered", "sauteed"]
+    },
+    "tags": ["printed", "soup"],
+    "ingredients": [
+      "Oil (1/2 inch in pan)",
+      "3 large chopped onions",
+      "2 chopped green peppers",
+      "3 large chopped garlic cloves",
+      "1–2 lbs ground beef",
+      "2 (14 & 1/2 oz) cans tomatoes",
+      "1 (6 oz) can tomato paste",
+      "2–8 tbsp chili powder",
+      "1 tbsp sugar",
+      "Salt, pepper and paprika",
+      "2 bay leaves",
+      "1 tsp cumin",
+      "1 tsp basil",
+      "Pinch of cayenne or hot chili sauce",
+      "1–2 cans kidney beans or Ranch Style beans"
+    ],
+    "instructions": [
+      "Saute onions, peppers and garlic in oil until soft. Brown beef separately, drain and add to vegetables.",
+      "Add tomatoes, paste, chili powder (start with 2 tbsp), sugar, seasonings, bay leaves, cumin, basil and cayenne or hot sauce. Simmer 30 minutes.",
+      "Add kidney beans."
+    ],
+    "notes": "Given by Barbie Dutton, from Alice's Restaurant, New York."
+  },
+  {
+    "id": "sb-024-01",
+    "title": "Tabouli Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 24,
+    "pdf_page": 24,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "4 bunches parsley, chopped fine",
+      "1/2 cup fine cracked wheat (bulgur)",
+      "2 large tomatoes, diced",
+      "1 bunch green onions, chopped fine",
+      "1 tsp pepper",
+      "1 & 1/2 tsp salt",
+      "1 cucumber, chopped fine (optional)",
+      "2 tbsp dried mint, crushed fine",
+      "1/2 cup olive oil",
+      "1/2 cup lemon juice (3 lemons)"
+    ],
+    "instructions": [
+      "Wash parsley, pick from stems and chop very fine. Mix wheat, parsley, tomatoes, onions, pepper, salt, cucumber and mint. Add oil and lemon juice",
+      "stir until combined."
+    ],
+    "notes": "Suad Bayouth's recipe."
+  },
+  {
+    "id": "sb-025-01",
+    "title": "Oriental Chicken Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 25,
+    "pdf_page": 25,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "1 bag chopped Chinese or white cabbage",
+      "1 cup chopped fresh cilantro",
+      "1 cup slightly chopped peanuts",
+      "1 bunch green onions, chopped",
+      "1 & 1/2 cups chopped cucumber (deseeded or English)",
+      "3 stalks celery, chopped",
+      "Dressing: 1/4 cup soy sauce",
+      "1/2 cup olive oil",
+      "1/4 cup vinegar",
+      "1 tsp honey",
+      "2 tsp Dijon mustard",
+      "1 tbsp peanut butter",
+      "1 tsp powdered ginger",
+      "Chicken, diced"
+    ],
+    "instructions": ["Add diced chicken."],
+    "notes": "Cathy Branch. No other directions recorded."
+  },
+  {
+    "id": "sb-026-01",
+    "title": "Cucumber Detox Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 26,
+    "pdf_page": 26,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["vegetable", "fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "1 cucumber, peeled and deseeded",
+      "1 tbsp minced onion",
+      "1 avocado, peeled",
+      "1 tbsp olive oil",
+      "1 tbsp lemon juice",
+      "1 tbsp apple cider vinegar",
+      "1 cup water",
+      "1/4 tsp sea salt",
+      "Dash cayenne"
+    ],
+    "instructions": ["Blend on high. Serve cool."],
+    "notes": "Dr. Axe. Duplicate scans on PDF pages 27 and 28.",
+    "pdf_pages": [26, 27, 28]
+  },
+  {
+    "id": "sb-029-01",
+    "title": "Paula Lambert's Tomato and Mozzarella Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 29,
+    "pdf_page": 29,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "2 large ripe tomatoes, peeled",
+      "8 oz fresh mozzarella",
+      "1/4 tsp salt",
+      "1/4 tsp freshly ground black pepper",
+      "3 tbsp extra virgin olive oil",
+      "1 tbsp basil pesto",
+      "1 large sprig fresh basil"
+    ],
+    "instructions": [
+      "Chop tomatoes and mozzarella into 1-inch cubes. Place in serving bowl, sprinkle with salt and pepper.",
+      "Mix oil and basil pesto, drizzle over tomatoes and mozzarella. Toss and marinate at least an hour. Toss before serving and garnish with basil."
+    ],
+    "notes": "Substitute about 6 fresh basil leaves cut into narrow strips for pesto.",
+    "yield": "4 servings"
+  },
+  {
+    "id": "sb-030-01",
+    "title": "Sweet Potatoes with Maple Syrup and Toasted Pecans",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 30,
+    "pdf_page": 30,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["vegetable", "fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "side"],
+    "ingredients": [
+      "5 medium sweet potatoes (about 3 lbs)",
+      "3–4 tbsp soft butter",
+      "1/4 cup maple syrup",
+      "1 tsp orange zest",
+      "1/2 cup chopped toasted pecans",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Peel potatoes, cut into 3–4 inch chunks and cover with lightly salted cold water. Cook covered over medium-high heat 20–30 minutes until tender",
+      "drain.",
+      "Add butter, syrup and orange zest. Mash or beat on low speed. Fold in pecans and season to taste."
+    ],
+    "notes": "John F. Carafoli.",
+    "yield": "6–8 servings"
+  },
+  {
+    "id": "sb-031-01",
+    "title": "WW Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 31,
+    "pdf_page": 31,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["simmered", "boiled"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "2 lbs lean meat",
+      "1 tbsp extra virgin olive oil",
+      "1 large onion, chopped",
+      "1 clove garlic",
+      "1 small cabbage, chopped",
+      "2 (14.5 oz) cans low-sodium tomatoes",
+      "1 (8 oz) can tomato sauce",
+      "1/2 cup water",
+      "1 tsp black pepper",
+      "1 tsp sea salt"
+    ],
+    "instructions": [
+      "Brown meat and onion in large skillet. Add garlic and simmer 1 minute.",
+      "Add cabbage, tomatoes and sauce. Bring to a boil, cover and simmer 30 minutes."
+    ],
+    "notes": "Original note: 9 points whole pot."
+  },
+  {
+    "id": "sb-032-01",
+    "title": "Bacon Cheeseburger Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 32,
+    "pdf_page": 32,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": [
+        "beef",
+        "pork",
+        "poultry",
+        "cheese",
+        "grain",
+        "vegetable"
+      ],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "soup", "verify", "incomplete-directions"],
+    "ingredients": [
+      "1 lb ground beef, cooked and drained",
+      "1 (15 oz) can diced tomatoes, drained",
+      "1 (32 oz) chicken broth",
+      "4 cups potatoes, peeled and cubed",
+      "2 cups sharp cheddar, grated",
+      "1 cup heavy cream",
+      "1/2 cup chopped carrot",
+      "1/2 cup chopped green bell pepper",
+      "1/4 cup all-purpose flour",
+      "3 cloves garlic, minced",
+      "2 ribs celery, chopped",
+      "1 large onion, chopped",
+      "1/2 tsp chili powder",
+      "Salt and pepper to taste",
+      "Bacon, crumbled"
+    ],
+    "instructions": [],
+    "notes": "Card says over, but reverse not identified. (verify) Directions missing.",
+    "yield": "8 servings"
+  },
+  {
+    "id": "sb-033-01",
+    "title": "Potato-Corn Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 33,
+    "pdf_page": 33,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["poultry", "cheese", "grain", "vegetable"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "soup", "verify", "incomplete-directions"],
+    "ingredients": [
+      "1 package O'Brien potatoes",
+      "1 package frozen corn",
+      "1 can chicken broth",
+      "1 can milk",
+      "1 lb Velveeta cheese"
+    ],
+    "instructions": [],
+    "notes": "No directions recorded. (verify) Milk amount overwritten. See PDF page 39."
+  },
+  {
+    "id": "sb-034-01",
+    "title": "Chinese Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 34,
+    "pdf_page": 34,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["beef", "vegetable"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "salad", "incomplete-directions"],
+    "ingredients": [
+      "1 (16 oz) bag coleslaw",
+      "1 package beef-flavored ramen soup",
+      "1/4 cup sunflower seeds",
+      "1/2 cup slivered almonds",
+      "1/4 cup chopped green onions",
+      "Dressing: 3 tbsp wine vinegar",
+      "3 tbsp sugar",
+      "1/4 cup oil",
+      "1/4 cup water",
+      "Seasoning packet from soup",
+      "1/2 tsp salt"
+    ],
+    "instructions": [],
+    "notes": "Elaine Reynolds. Card says over. See binder copy on PDF page 38. No directions recorded."
+  },
+  {
+    "id": "sb-035-01",
+    "title": "Cabbage & Sausage Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 35,
+    "pdf_page": 35,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["pork", "vegetable"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "soup", "incomplete-directions"],
+    "ingredients": [
+      "1 head cabbage, chopped",
+      "1 bell pepper, chopped",
+      "1 onion, chopped",
+      "1/2 cup vinegar",
+      "1/2 cup sugar",
+      "1 can Rotel tomatoes",
+      "Chopped sausage"
+    ],
+    "instructions": [],
+    "notes": "Tricia Mankin (verify name). See PDF page 41 for directions."
+  },
+  {
+    "id": "sb-036-01",
+    "title": "Jellied Cranberry Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 36,
+    "pdf_page": 36,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["vegetable", "fruit"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "salad", "incomplete-directions"],
+    "ingredients": [
+      "2 cups fresh cranberries",
+      "2 oranges, unpeeled, seeded and cut into eighths",
+      "1 carrot, scraped and cut into pieces",
+      "1 cup pecans",
+      "3/4 cup sugar",
+      "1 (8 oz) can crushed pineapple, drained",
+      "2 (3 oz) packages raspberry-flavored gelatin",
+      "1 cup boiling water",
+      "1 cup cold water"
+    ],
+    "instructions": [],
+    "notes": "See PDF page 44 for comparable full recipe. No directions recorded."
+  },
+  {
+    "id": "sb-037-01",
+    "title": "Cheese Potato Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 37,
+    "pdf_page": 37,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["cheese", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "5 lbs potatoes",
+      "1 lb carrots",
+      "1 onion",
+      "5 cups milk",
+      "1/2 stick butter",
+      "2 cups reserved cooking liquid",
+      "1 & 1/2 lbs Velveeta cheese"
+    ],
+    "instructions": [
+      "Cook potatoes, carrots and onion until mushy. Drain and save juice. Blend together.",
+      "Add milk, butter and reserved juice and heat. Add Velveeta."
+    ],
+    "notes": "Darla Reminger (verify name)."
+  },
+  {
+    "id": "sb-038-01",
+    "title": "Chinese Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 38,
+    "pdf_page": 38,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["beef", "grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "salad"],
+    "ingredients": [
+      "1 (16 oz) bag coleslaw",
+      "1 package beef-flavored ramen soup",
+      "1/4 cup sunflower seeds",
+      "1/2 cup slivered almonds",
+      "1/4 cup chopped green onions",
+      "Dressing: 3 tbsp wine vinegar",
+      "3 tbsp sugar",
+      "1/4 cup oil",
+      "1/4 cup water",
+      "1/2 tsp salt",
+      "Seasoning packet from noodles"
+    ],
+    "instructions": [
+      "Toast almonds and sunflower seeds. Break up uncooked noodles in bag by hand.",
+      "30 minutes before serving combine coleslaw, onions, nuts, noodles and dressing. Mix well."
+    ],
+    "notes": "Elaine Reynolds. Copy of PDF page 34 with directions."
+  },
+  {
+    "id": "sb-039-01",
+    "title": "Potato Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 39,
+    "pdf_page": 39,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["poultry", "cheese", "grain", "vegetable"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "soup", "incomplete-directions"],
+    "ingredients": [
+      "1 bag frozen O'Brien potatoes",
+      "1 bag frozen corn",
+      "1 can chicken broth",
+      "1 cup skim milk",
+      "1 lb Velveeta cheese"
+    ],
+    "instructions": [],
+    "notes": "No directions recorded. Similar to PDF page 33."
+  },
+  {
+    "id": "sb-040-01",
+    "title": "Santa Fe Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 40,
+    "pdf_page": 40,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["beef", "legume", "grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "2 lbs ground round",
+      "1 large chopped onion",
+      "1 package taco mix",
+      "1 package ranch dressing mix",
+      "2 cans pinto beans, drained",
+      "2 cans kidney beans, drained",
+      "1 can whole corn, drained",
+      "2 cans Mexican tomatoes",
+      "1 can water",
+      "1 can green chilies"
+    ],
+    "instructions": [
+      "Brown meat with onion, drain and add all other ingredients. Heat and serve."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-041-01",
+    "title": "Cabbage and Sausage Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 41,
+    "pdf_page": 41,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["pork", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "1 head cabbage",
+      "1 bell pepper",
+      "1 onion",
+      "1/2 cup vinegar",
+      "1/2 cup sugar",
+      "1 can Rotel tomatoes",
+      "1 lb sausage"
+    ],
+    "instructions": [
+      "Brown sausage and set aside. Chop cabbage, bell pepper and onion. Cook slowly in water just to cover.",
+      "Add vinegar, sugar, Rotel tomatoes and sausage."
+    ],
+    "notes": "Tricia. See PDF page 35."
+  },
+  {
+    "id": "sb-042-01",
+    "title": "Cheesy Potato Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 42,
+    "pdf_page": 42,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["cheese", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "soup"],
+    "ingredients": [
+      "5 lbs potatoes",
+      "1 lb carrots",
+      "1 chopped onion",
+      "5 cups milk",
+      "1/2 stick butter",
+      "1 & 1/2 lbs Velveeta cheese",
+      "2 cups reserved vegetable cooking liquid"
+    ],
+    "instructions": [
+      "Cook potatoes, carrots and onion until mushy. Drain and save juice. Blend together with milk, butter and reserved juice. Heat.",
+      "Add cheese. Heat slowly and serve hot."
+    ],
+    "notes": "See PDF page 37."
+  },
+  {
+    "id": "sb-043-01",
+    "title": "Artichoke Rice Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 43,
+    "pdf_page": 43,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "grain", "vegetable"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "salad"],
+    "ingredients": [
+      "1 (6 oz) package chicken-flavored rice mix",
+      "4 green onions, chopped thin",
+      "1/2 green pepper, chopped",
+      "12 pimento-stuffed olives, sliced",
+      "2 (6 oz) jars marinated artichoke hearts",
+      "1/4–1/2 tsp curry powder",
+      "1/3 cup mayonnaise or salad dressing"
+    ],
+    "instructions": [
+      "Cook rice as directed, omitting butter. Cool in large bowl. Drain artichoke hearts, save juice.",
+      "Cut hearts in half and combine with mayonnaise and curry powder. Mix rice with artichoke liquid, then add onion, green pepper and olives.",
+      "Toss artichoke hearts with rice mixture. Chill."
+    ],
+    "notes": "",
+    "yield": "6 servings"
+  },
+  {
+    "id": "sb-044-01",
+    "title": "Holiday Cranberry Relish",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 44,
+    "pdf_page": 44,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["vegetable", "fruit"],
+      "cooking_method": ["boiled", "chilled"]
+    },
+    "tags": ["handwritten", "salad"],
+    "ingredients": [
+      "2 cups fresh cranberries",
+      "2 whole oranges",
+      "1 carrot",
+      "1 cup pecans",
+      "3/4 cup sugar",
+      "1 (8 oz) can crushed pineapple",
+      "2 (3 oz) packages raspberry Jell-O",
+      "1 cup boiling water",
+      "1 cup cold water"
+    ],
+    "instructions": [
+      "Pulse cranberries, unpeeled oranges, carrot and pecans in food processor until finely chopped. Combine with sugar and pineapple",
+      "stir well.",
+      "Dissolve Jell-O in boiling water. Add cold water and add to cranberry mixture. Stir well. Chill and serve."
+    ],
+    "notes": "See PDF page 36."
+  },
+  {
+    "id": "sb-045-01",
+    "title": "Tabola",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 45,
+    "pdf_page": 45,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["grain", "vegetable"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "salad"],
+    "ingredients": [
+      "10 tomatoes, chopped",
+      "Juice of 5 lemons",
+      "1 & 1/2 cups cracked wheat",
+      "2 large green peppers, finely chopped",
+      "1 large bunch parsley, snipped",
+      "2 bunches green onions",
+      "1/2 cup salad oil",
+      "2 cucumbers, finely chopped"
+    ],
+    "instructions": [
+      "Combine all ingredients, putting tomatoes in last. Stir and chill."
+    ],
+    "notes": "Lasts several days; pretty at Christmas (red and green). See PDF page 5."
+  },
+  {
+    "id": "sb-046-01",
+    "title": "Brazos Club Red Onion Bisque",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 46,
+    "pdf_page": 46,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": [
+        "pork",
+        "poultry",
+        "cheese",
+        "grain",
+        "vegetable"
+      ],
+      "cooking_method": ["simmered", "boiled", "sauteed"]
+    },
+    "tags": ["handwritten", "soup", "verify"],
+    "ingredients": [
+      "5 medium red onions",
+      "2 slices bacon",
+      "2 cups heavy cream",
+      "3 oz white wine",
+      "2 quarts chicken stock",
+      "4 oz butter",
+      "Salt and pepper",
+      "White roux (equal weights butter and flour)",
+      "Bread croutons and Boursin cheese, optional"
+    ],
+    "instructions": [
+      "Saute bacon in heavy saucepan until just brown. Add sliced red onions and half the butter. Cook until translucent. Add white wine and reduce until almost dry.",
+      "Add chicken stock and heavy cream, bring to a boil and simmer 10 minutes. Thicken with roux to desired consistency. Cook 5 minutes, season with salt and pepper and stir in remaining butter.",
+      "May be topped with bread croutons and Boursin cheese. For roux, cook equal weights butter and flour for 10 minutes, stirring constantly with wooden spoon."
+    ],
+    "notes": "(verify) Wine and corrected butter quantity."
+  },
+  {
+    "id": "sb-047-01",
+    "title": "Sharlie's Cream Soup",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 47,
+    "pdf_page": 47,
+    "facets": {
+      "course_role": ["soup"],
+      "primary_protein_base": ["poultry", "cheese", "vegetable"],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["handwritten", "soup", "verify"],
+    "ingredients": [
+      "4 chicken bouillon cubes",
+      "4 & 1/2 cups water",
+      "6 large zucchini",
+      "2 large carrots",
+      "1 large onion",
+      "2 (4 oz) packages cream cheese"
+    ],
+    "instructions": [
+      "Bring water and bouillon to boil. Add sliced zucchini, carrots and onion, and cook until tender, about 15 minutes.",
+      "Pour into blender 2–3 cups at a time and puree. Add cream cheese while hot. Serve hot or cold."
+    ],
+    "notes": "Double recipe for a group. (verify) Name. See PDF page 16."
+  },
+  {
+    "id": "sb-048-01",
+    "title": "Broccoli Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 48,
+    "pdf_page": 48,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["pork", "vegetable", "fruit"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "salad", "incomplete-directions"],
+    "ingredients": [
+      "Broccoli",
+      "Bermuda onion",
+      "Bacon",
+      "Raisins",
+      "Dressing: 1 cup mayonnaise",
+      "1/2 cup sugar",
+      "2 tbsp apple cider vinegar"
+    ],
+    "instructions": [],
+    "notes": "No directions or salad quantities recorded."
+  },
+  {
+    "id": "sb-049-01",
+    "title": "Grape Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 49,
+    "pdf_page": 49,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["cheese", "fruit"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "salad", "incomplete-directions"],
+    "ingredients": [
+      "4 lbs red and green grapes",
+      "1 (8 oz) package cream cheese",
+      "1 (8 oz) sour cream",
+      "1/2 cup white sugar",
+      "1 tsp vanilla",
+      "4 oz chopped pecans",
+      "2 tbsp brown sugar"
+    ],
+    "instructions": [],
+    "notes": "No directions recorded."
+  },
+  {
+    "id": "sb-050-01",
+    "title": "Mexican Cornbread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 50,
+    "pdf_page": 50,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": [
+        "beef",
+        "pork",
+        "egg",
+        "cheese",
+        "grain",
+        "vegetable"
+      ],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "bread", "verify"],
+    "ingredients": [
+      "1 lb hamburger",
+      "2 or 3 hot jalapeno peppers",
+      "1 large onion",
+      "1 cup cornmeal",
+      "1 cup sweet milk",
+      "2 eggs",
+      "1 can cream-style corn",
+      "1/4 cup bacon drippings, melted",
+      "1/2 tsp soda",
+      "1/2 lb cheddar cheese, grated"
+    ],
+    "instructions": [
+      "Cook hamburger, peppers and onion until brown, then drain.",
+      "Meanwhile mix cornmeal, milk, eggs, corn, drippings and soda. Grate cheddar cheese."
+    ],
+    "notes": "(verify) Faint bottom directions, including layering and baking, are not legible. Duplicate scan PDF page 51.",
+    "pdf_pages": [50, 51]
+  },
+  {
+    "id": "sb-052-01",
+    "title": "Baked Chicken Breasts",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 52,
+    "pdf_page": 52,
+    "facets": {
+      "course_role": ["main"],
+      "primary_protein_base": ["poultry", "grain", "vegetable"],
+      "cooking_method": ["baked", "chilled"]
+    },
+    "tags": ["printed", "main"],
+    "ingredients": [
+      "6–8 medium chicken breasts",
+      "1 cup sour cream",
+      "2 tbsp lemon juice",
+      "2 tsp Worcestershire sauce",
+      "2 tsp celery salt",
+      "1 tsp paprika",
+      "A little seasoned salt (optional)",
+      "1 clove garlic, chopped",
+      "2 tsp salt",
+      "1/4 tsp pepper",
+      "Unflavored bread crumbs",
+      "1/2 cup shortening (butter-flavored Crisco)",
+      "1/2 cup butter"
+    ],
+    "instructions": [
+      "Mix sour cream, lemon juice and seasonings. Place chicken in 11x17 Pyrex, coat both sides with mixture, cover and refrigerate overnight.",
+      "Remove breasts, roll in bread crumbs and discard marinade. Place in greased 11x17 dish. Melt shortening and butter and spoon 1/2–2/3 mixture over chicken.",
+      "Bake uncovered at 350°F for 45 minutes, spoon remaining butter mixture over and bake another 10–15 minutes."
+    ],
+    "notes": "Nancy Smith, forwarded January 2004."
+  },
+  {
+    "id": "sb-053-01",
+    "title": "Sausage Souffle",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 53,
+    "pdf_page": 53,
+    "facets": {
+      "course_role": ["main"],
+      "primary_protein_base": ["pork", "egg", "cheese", "grain"],
+      "cooking_method": ["baked", "chilled"]
+    },
+    "tags": ["handwritten", "main"],
+    "ingredients": [
+      "6 slices soft bread, cubed",
+      "2 cups shredded cheddar",
+      "1 lb sausage, cooked and drained (can use hot)",
+      "3 eggs",
+      "2 tsp dry mustard",
+      "2 cups milk",
+      "1 can mushroom soup"
+    ],
+    "instructions": [
+      "Spread bread evenly in well-greased 9x13 dish. Sprinkle cheese over bread. Arrange sausage on top.",
+      "Beat eggs with 1 & 1/2 cups milk. Mix remaining 1/2 cup milk with mustard and soup. Pour egg mixture over bread, cheese and sausage and top with soup mixture.",
+      "Cover tightly and refrigerate overnight. Place in cold oven set at 300°F. Bake 1 hour until puffy and brown."
+    ],
+    "notes": "Betty Mullins.",
+    "yield": "12 servings"
+  },
+  {
+    "id": "sb-054-01",
+    "title": "Hot Chicken Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 54,
+    "pdf_page": 54,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["poultry", "cheese", "grain", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "salad"],
+    "ingredients": [
+      "1/2 (10 oz) package thin spaghetti, cooked",
+      "1 cup celery, cut up",
+      "1 tbsp minced onion",
+      "1 can cream of chicken soup",
+      "1 cup mayonnaise",
+      "1 cup shredded cheddar cheese",
+      "2 cups cooked chicken chunks",
+      "Crushed potato chips"
+    ],
+    "instructions": ["Bake at 350°F for 45 minutes."],
+    "notes": "No additional directions recorded."
+  },
+  {
+    "id": "sb-055-01",
+    "title": "Chicken-Asparagus Cornbread Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 55,
+    "pdf_page": 55,
+    "facets": {
+      "course_role": ["bread", "casserole"],
+      "primary_protein_base": ["poultry", "cheese", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "bread", "casserole"],
+    "ingredients": [
+      "1 stick butter",
+      "1 can asparagus, drained, reserve liquid",
+      "1 cup cut-up chicken",
+      "1 cup grated cheese",
+      "1 package cornbread mix",
+      "1 can cream of chicken soup, thinned with asparagus liquid",
+      "1 small jar stuffed olives, sliced"
+    ],
+    "instructions": [
+      "Melt butter in 8x8 casserole. Layer drained asparagus, then chicken and cheese. Top with cornbread mix prepared according to package directions. Bake at 350°F for 35 minutes or more.",
+      "Serve with sauce made from soup thinned with asparagus liquid and sliced olives."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-056-01",
+    "title": "King Ranch Chicken",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 56,
+    "pdf_page": 56,
+    "facets": {
+      "course_role": ["main"],
+      "primary_protein_base": ["poultry", "cheese", "grain", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "main"],
+    "ingredients": [
+      "3–4 lbs chicken breasts, boiled and diced (reserve stock)",
+      "1 dozen fresh corn tortillas",
+      "1 can cream of mushroom soup",
+      "1 can cream of chicken soup",
+      "3/4 lb grated cheddar",
+      "1 cup chopped onion",
+      "1 tsp chili powder",
+      "1 cup milk",
+      "1 small can Rotel tomatoes"
+    ],
+    "instructions": [
+      "Blend soup, milk and chili powder. Line sides and bottom of greased 3-quart casserole with tortillas. Sprinkle with 2 tbsp chicken stock.",
+      "Layer half soup mixture, half diced chicken, half chopped onion and half cheese. Cover with tortillas and 2 tbsp stock, repeat layers.",
+      "Top with Rotel tomatoes. Bake at 350°F for 1 hour."
+    ],
+    "notes": "Stephanie (verify surname)."
+  },
+  {
+    "id": "sb-057-01",
+    "title": "Panhandle Casserole - Breakfast",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 57,
+    "pdf_page": 57,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": ["pork", "egg", "cheese", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "main", "casserole"],
+    "ingredients": [
+      "1 lb lean hot sausage",
+      "3 (4 oz) cans green chilies, drained (2 chopped, 1 whole for lattice)",
+      "1 lb cheddar, grated",
+      "1 & 1/4 lb Monterey Jack, grated",
+      "9 eggs, beaten",
+      "1 cup milk",
+      "2 tbsp flour",
+      "Paprika"
+    ],
+    "instructions": [
+      "Brown sausage and drain on paper towels. Layer with cheeses and chopped chilies in 9x13 glass baking dish.",
+      "Combine eggs, milk and flour until well blended and pour over layers. Decorate top with strips of chilies in lattice design. Sprinkle with paprika. Bake 350°F for 40–45 minutes.",
+      "Slice and serve with fresh fruit and Berry Best muffins."
+    ],
+    "notes": "",
+    "yield": "8–10 servings"
+  },
+  {
+    "id": "sb-058-01",
+    "title": "Shrimp Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 58,
+    "pdf_page": 58,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": ["seafood", "cheese", "grain", "vegetable"],
+      "cooking_method": ["sauteed"]
+    },
+    "tags": ["handwritten", "main", "casserole", "verify"],
+    "ingredients": [
+      "2 lbs Velveeta",
+      "2 cans Rotel tomatoes",
+      "2 & 1/2–3 lbs shrimp, peeled and cleaned",
+      "2 green peppers",
+      "1 red pepper",
+      "1/2 cup green onions",
+      "1 & 1/2 cups celery",
+      "1 & 1/2 lbs mushrooms",
+      "3 tbsp butter",
+      "Rice"
+    ],
+    "instructions": [
+      "Saute green onions, peppers, celery and mushrooms in butter.",
+      "Add Velveeta until melted. Add shrimp and Rotel. Serve over rice."
+    ],
+    "notes": "Half for family. (verify) No shrimp cooking time recorded.",
+    "yield": "12–14 servings"
+  },
+  {
+    "id": "sb-059-01",
+    "title": "Mexican Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 59,
+    "pdf_page": 59,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": [
+        "beef",
+        "pork",
+        "egg",
+        "cheese",
+        "grain",
+        "vegetable"
+      ],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "main", "casserole"],
+    "ingredients": [
+      "1 lb hamburger",
+      "2–3 hot jalapeno peppers",
+      "1 large onion",
+      "1 cup cornmeal",
+      "1 cup sweet milk",
+      "2 eggs",
+      "1 can cream-style corn",
+      "1/4 cup bacon drippings, melted",
+      "1/2 tsp soda",
+      "1/2 lb cheddar cheese, grated"
+    ],
+    "instructions": [
+      "Cook hamburger, peppers and onion until brown, then drain. Meanwhile mix cornmeal, milk, eggs, corn, drippings and soda.",
+      "Layer meat and cheese in baking pan. Top with cornbread mixture. Bake at 350°F until cornbread is browned."
+    ],
+    "notes": "Similar to PDF pages 50–51."
+  },
+  {
+    "id": "sb-060-01",
+    "title": "Stuffed Baby Potatoes",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 60,
+    "pdf_page": 60,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["pork", "cheese", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "appetizer"],
+    "ingredients": [
+      "36 mini red potatoes",
+      "1 cup grated cheddar cheese",
+      "16 oz sour cream",
+      "1 package peppered bacon bits"
+    ],
+    "instructions": [
+      "Cut ends off potatoes to make flat edges. Place flat side down on greased sheet. Bake 400°F for 30–45 minutes until tender. Cool.",
+      "Use small end of melon baller to scoop out small section",
+      "combine cheddar and sour cream. Place 2–3 tsp mixture in each hollow",
+      "sprinkle bacon bits and serve at room temperature."
+    ],
+    "notes": "Duplicate scan PDF page 61.",
+    "pdf_pages": [60, 61],
+    "yield": "12 appetizer servings"
+  },
+  {
+    "id": "sb-062-01",
+    "title": "Summertime Potatoes",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 62,
+    "pdf_page": 62,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["printed", "side"],
+    "ingredients": [
+      "1 & 1/2–2 lbs small whole new potatoes",
+      "1/3 cup chopped cucumber",
+      "2 tbsp chopped green onion",
+      "2 tbsp chopped green pepper",
+      "2 tbsp sliced radishes",
+      "1 tsp salt",
+      "Dash pepper",
+      "1/2 cup sour cream",
+      "Parsley, optional"
+    ],
+    "instructions": [
+      "Wash and scrape potatoes. Cook until tender in boiling salted water",
+      "drain. Combine cucumber, onion, pepper, radishes, salt, pepper and sour cream. Heat on medium, but do not boil.",
+      "Pour over hot potatoes",
+      "serve immediately. Garnish with parsley if desired."
+    ],
+    "notes": "PDF page 63 is another scan of the same recipe, with title. See also page 65.",
+    "pdf_pages": [62, 63],
+    "yield": "4 servings"
+  },
+  {
+    "id": "sb-064-01",
+    "title": "French-Style Asparagus",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 64,
+    "pdf_page": 64,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["printed", "side"],
+    "ingredients": [
+      "2 (10 oz) packages frozen asparagus spears",
+      "1/2 cup cooking oil",
+      "2 tbsp red wine vinegar",
+      "1/2 tsp salt",
+      "1/2 tsp sugar",
+      "1/2 tsp dry mustard",
+      "1/2 tsp paprika",
+      "1/2 tsp ground basil",
+      "2 tsp instant onion flakes",
+      "1/4 tsp pepper"
+    ],
+    "instructions": [
+      "Cook asparagus according to package directions and drain. Combine remaining ingredients in blender, blend on high a few seconds.",
+      "Pour marinade over asparagus and cool. Cover and chill about 1 hour or longer before serving."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-065-01",
+    "title": "Summertime Potatoes",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 65,
+    "pdf_page": 65,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["printed", "handwritten", "side"],
+    "ingredients": [
+      "1 & 1/2–2 lbs small whole new potatoes",
+      "1/3 cup chopped cucumber",
+      "2 tbsp chopped green onion",
+      "2 tbsp chopped green pepper",
+      "2 tbsp sliced radishes",
+      "1 tsp salt",
+      "1/8 tsp pepper",
+      "1/2 cup sour cream",
+      "Parsley, optional"
+    ],
+    "instructions": [
+      "Wash and scrape potatoes. Cook until tender in boiling salted water",
+      "drain. Combine cucumber, onion, green pepper, radishes, salt, pepper and sour cream. Heat on medium but do not boil.",
+      "Pour over hot potatoes and serve immediately. Garnish with parsley if desired."
+    ],
+    "notes": "Handwritten note: delicious. Variant of PDF pages 62–63 specifying pepper amount."
+  },
+  {
+    "id": "sb-066-01",
+    "title": "Shoe-Peg Corn Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 66,
+    "pdf_page": 66,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": ["cheese", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "main", "casserole"],
+    "ingredients": [
+      "2 (12 oz) cans shoepeg corn, drained",
+      "8 oz cream cheese",
+      "1/4 cup milk",
+      "1/4 cup butter",
+      "1 (4 oz) can chopped green chilies",
+      "Topping: 1 sleeve Ritz crackers",
+      "1/4 cup melted butter"
+    ],
+    "instructions": [
+      "Mix ingredients, pour into greased casserole, top with crackers and melted butter. Bake at 350°F for 30 minutes."
+    ],
+    "notes": "Cream cheese handwritten in place of crossed-out sour cream."
+  },
+  {
+    "id": "sb-067-01",
+    "title": "Escalloped Potatoes",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 67,
+    "pdf_page": 67,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["poultry", "cheese", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "side"],
+    "ingredients": [
+      "2 lbs frozen hash brown potatoes, thawed",
+      "1/2 cup melted butter",
+      "1 tsp salt",
+      "1/4 tsp pepper",
+      "1 can cream of chicken soup, undiluted",
+      "2 cups grated cheddar",
+      "1/2 cup chopped onion",
+      "2 cups sour cream",
+      "Topping: 2 cups cornflakes, crushed",
+      "1/4 cup melted butter"
+    ],
+    "instructions": [
+      "Heat oven to 350°F. Thaw potatoes and combine with remaining ingredients except cornflake mixture.",
+      "Sprinkle buttered cornflakes on top. Use 3-quart casserole or large flat glass baking dish. Bake 45 minutes."
+    ],
+    "notes": "",
+    "yield": "10–12 servings"
+  },
+  {
+    "id": "sb-068-01",
+    "title": "Snickerdoodles",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 68,
+    "pdf_page": 68,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert", "cookie", "verify"],
+    "ingredients": [
+      "1 cup soft shortening",
+      "1 & 1/2 cups sugar",
+      "2 eggs",
+      "2 & 3/4 cups flour",
+      "2 tsp cream of tartar",
+      "1 tsp soda",
+      "1 tsp salt",
+      "Coating: 2 tbsp sugar",
+      "1 tsp cinnamon"
+    ],
+    "instructions": [
+      "Cream shortening, sugar and eggs. Stir in flour, cream of tartar, soda and salt.",
+      "Roll into balls. Bake plain for decorating or roll in sugar and cinnamon. Bake at 350°F on ungreased cookie sheet."
+    ],
+    "notes": "Continued on PDF page 69. (verify) Very faint scan, especially salt and shortening quantities. No baking time recorded.",
+    "pdf_pages": [68, 69]
+  },
+  {
+    "id": "sb-070-01",
+    "title": "Bill's Pumpkin Bread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 70,
+    "pdf_page": 70,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["egg", "grain", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "bread"],
+    "ingredients": [
+      "3 & 1/3 cups flour",
+      "2 tsp soda",
+      "1/2 tsp salt",
+      "1 tsp cinnamon",
+      "3 cups sugar",
+      "1/2 cup chopped dates",
+      "1/2 cup chopped nuts",
+      "4 eggs",
+      "1 cup cooking oil",
+      "1/3 cup water",
+      "1 No. 303 can (2 cups) pumpkin"
+    ],
+    "instructions": [
+      "Combine dry ingredients",
+      "dredge dates and nuts in flour mixture. Beat eggs well, then add oil, water and pumpkin. Mix well.",
+      "Combine dry and liquid ingredients. Pour into two greased and floured 9 & 1/2 x 5 & 1/2 x 2 & 3/4-inch loaf pans. Bake 350°F for 1 & 1/4 hours."
+    ],
+    "notes": "Similar to PDF pages 94, 110."
+  },
+  {
+    "id": "sb-071-01",
+    "title": "Trisha Brindley's Barge Brownies",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 71,
+    "pdf_page": 71,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "2 cups sugar",
+      "3 tbsp cocoa",
+      "1 tsp vanilla",
+      "1 cup flour",
+      "1 tsp salt",
+      "3/4 cup Wesson oil",
+      "4 eggs"
+    ],
+    "instructions": [
+      "Mix and pour into greased and floured 9x13 pan. Bake 350°F for 30–35 minutes."
+    ],
+    "notes": "Great with ice cream."
+  },
+  {
+    "id": "sb-072-01",
+    "title": "Pumpkin Pudding",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 72,
+    "pdf_page": 72,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["fruit"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "1 (3.4 oz) package instant vanilla pudding mix",
+      "1 cup canned or mashed pumpkin",
+      "1 & 1/2 cups cold skim milk",
+      "1/2 tsp cinnamon",
+      "Whipped topping and cinnamon, optional"
+    ],
+    "instructions": [
+      "Beat pudding mix and milk until well blended, about 2 minutes. Stir in pumpkin and cinnamon. Cover and chill according to package directions. Serve in small dessert cups with whipped topping and cinnamon if desired."
+    ],
+    "notes": "WIC program holiday recipe.",
+    "yield": "4 servings"
+  },
+  {
+    "id": "sb-073-01",
+    "title": "Coffee Mug Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 73,
+    "pdf_page": 73,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "dessert", "verify", "incomplete-directions"],
+    "ingredients": [
+      "4 tbsp plain flour",
+      "4 tbsp sugar",
+      "2 tbsp cocoa",
+      "1 egg",
+      "3 tbsp milk",
+      "3 tbsp oil",
+      "3 tbsp chocolate chips",
+      "Small splash vanilla"
+    ],
+    "instructions": [],
+    "notes": "Use one coffee mug. (verify) Oil quantity overwritten. No directions recorded."
+  },
+  {
+    "id": "sb-074-01",
+    "title": "Chocolate Devil's Food Cake Notes",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 74,
+    "pdf_page": 74,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": [],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "recipe-note", "dessert", "verify"],
+    "ingredients": [
+      "Chocolate devil's food cake",
+      "Coconut pecan frosting",
+      "Rum",
+      "Powdered sugar"
+    ],
+    "instructions": [
+      "Use rum in place of water (appears to say 1/2 rum). Sift powdered sugar on top."
+    ],
+    "notes": "(verify) Fragmentary cake note, no complete recipe or quantities."
+  },
+  {
+    "id": "sb-075-01",
+    "title": "Cake Variation Notes",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 75,
+    "pdf_page": 75,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["fruit"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "recipe-note", "dessert", "verify"],
+    "ingredients": [
+      "Yellow cake",
+      "Rum",
+      "Coconut pecan frosting",
+      "Pineapple (question mark in source)",
+      "White French vanilla cake",
+      "White chocolate almond",
+      "Kahlua"
+    ],
+    "instructions": [
+      "Spray pan with Baker's Joy. Use Kahlua instead of water for white chocolate almond variation."
+    ],
+    "notes": "(verify) Fragmentary handwritten flavor ideas, not a complete recipe."
+  },
+  {
+    "id": "sb-076-01",
+    "title": "Pecan Pie Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 76,
+    "pdf_page": 76,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "1 yellow cake mix",
+      "1 egg",
+      "1/3 cup oil",
+      "Filling: 4 eggs",
+      "1 cup dark Karo",
+      "1/4 cup melted butter",
+      "1 cup sugar",
+      "2 cups chopped pecans",
+      "1 tsp vanilla"
+    ],
+    "instructions": [
+      "Mix and crumble first three ingredients in 9x13 baking dish, pat down and bake 15 minutes at 350°F.",
+      "Beat filling eggs, Karo, butter and sugar. Add pecans and vanilla. Pour over baked cake mixture and return to oven for 30 minutes or longer, until set like pecan pie."
+    ],
+    "notes": "Peggy Cummins, from friend in Kingsland, TX. See PDF page 117 for clearer copy.",
+    "pdf_pages": [76, 117]
+  },
+  {
+    "id": "sb-078-01",
+    "title": "Penuche Frosting",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 78,
+    "pdf_page": 78,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": [],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["handwritten", "dessert", "verify"],
+    "ingredients": [
+      "1/2 cup butter",
+      "1/2 cup brown sugar",
+      "1/4 cup milk",
+      "1 & 3/4–2 cups sifted powdered sugar"
+    ],
+    "instructions": [
+      "Melt butter, stir in brown sugar. Boil and stir over low heat 2 minutes.",
+      "Add milk and bring to boil. Add sifted powdered sugar."
+    ],
+    "notes": "(verify) Title, attribution and brown sugar amount faint. See PDF page 79 for another version."
+  },
+  {
+    "id": "sb-079-01",
+    "title": "Penuche Icing",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 79,
+    "pdf_page": 79,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": [],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "1/2 cup butter",
+      "1 cup brown sugar",
+      "1/4 cup milk",
+      "2 cups or more powdered sugar"
+    ],
+    "instructions": [
+      "Boil butter and brown sugar 1 minute and cool. Add milk and powdered sugar."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-080-01",
+    "title": "Amaretto Fruit Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 80,
+    "pdf_page": 80,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": ["fruit"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["printed", "main", "casserole", "verify"],
+    "ingredients": [
+      "1 (16 oz) can peaches, cut in chunks",
+      "1 (16 oz) can pineapple chunks",
+      "1 (16 oz) can pears, cut in chunks",
+      "1 (16 oz) can dark Bing cherries",
+      "1/2 cup amaretto",
+      "1/2 lb bananas, sliced next day",
+      "1/2–1 cup brown sugar",
+      "1 package slivered almonds",
+      "1 stick butter",
+      "1 package macaroons (Archway, 2 packages), crumbled"
+    ],
+    "instructions": [
+      "Drain fruit. Pour amaretto over fruits other than bananas in plastic container",
+      "refrigerate overnight.",
+      "Next day drain fruit. Layer canned fruits, sliced bananas, macaroons, brown sugar, almonds and butter in casserole. Heat 20 minutes."
+    ],
+    "notes": "Title inferred. Duplicate fax on PDF page 101. (verify) Heating temperature not given.",
+    "pdf_pages": [80, 101]
+  },
+  {
+    "id": "sb-081-01",
+    "title": "Neiman Marcus Cookies",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 81,
+    "pdf_page": 81,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": []
+    },
+    "tags": ["handwritten", "dessert", "cookie", "incomplete-directions"],
+    "ingredients": [
+      "2 cups butter",
+      "4 cups flour",
+      "2 tsp soda",
+      "2 cups sugar",
+      "5 cups blended oatmeal",
+      "24 oz chocolate chips",
+      "2 cups brown sugar",
+      "1 tsp salt",
+      "1 (8 oz) Hershey bar, grated",
+      "4 eggs",
+      "2 tsp baking powder",
+      "2 cups chopped nuts of choice",
+      "2 tsp vanilla"
+    ],
+    "instructions": [],
+    "notes": "No directions recorded."
+  },
+  {
+    "id": "sb-082-01",
+    "title": "Apple Dumplings",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 82,
+    "pdf_page": 82,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "2 cans crescent rolls",
+      "2 Granny Smith apples",
+      "2 sticks butter",
+      "1 & 1/2 cups sugar",
+      "1/2 tsp cinnamon",
+      "1 tsp vanilla",
+      "1 (12 oz) Mountain Dew",
+      "Pecans and whipped cream, optional"
+    ],
+    "instructions": [
+      "Peel and cut apples into eighths. Microwave for 2 minutes. Roll each apple piece in crescent roll.",
+      "Place in greased 9x13 dish. Heat butter, sugar, cinnamon and vanilla and pour over top. Pour Mountain Dew between dumplings. Bake 350°F for 30 minutes. Serve warm with pecans, whipped cream or whatever."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-083-01",
+    "title": "Hummingbird Cake (Easy Version)",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 83,
+    "pdf_page": 83,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "cheese", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "1 box yellow cake mix",
+      "1 cup oil",
+      "3 eggs",
+      "2 bananas, chopped",
+      "1 (8 oz) can crushed pineapple",
+      "1 cup chopped nuts",
+      "Canned cream cheese frosting",
+      "Chopped nuts for topping"
+    ],
+    "instructions": [
+      "Stir all ingredients together, using dry cake mix. Use Bundt pan. Bake 350°F for 1 hour 10 minutes.",
+      "Spread cream cheese frosting on cooled cake and sprinkle chopped nuts on top."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-084-01",
+    "title": "Disney Chocolate Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 84,
+    "pdf_page": 84,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked", "frozen"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "2 & 1/2 oz unsalted butter",
+      "3 egg yolks",
+      "6 oz bittersweet chocolate",
+      "2 oz almond flour (any nut flour or specialty)",
+      "3 oz cornstarch",
+      "3 egg whites",
+      "2 & 1/2 oz granulated sugar",
+      "Softened unsalted butter and flour for greasing",
+      "Reserved chocolate ganache (PDF page 86)",
+      "Ice cream, whipped cream and fresh raspberries, for serving",
+      "Chocolate shavings, for topping"
+    ],
+    "instructions": [
+      "In the bowl of an electric mixer fitted with a paddle attachment, combine butter and egg yolks. Mix on medium-high until light and creamy, scraping bowl occasionally.",
+      "Add chocolate, almond flour and cornstarch and mix to incorporate. Set aside momentarily.",
+      "In another bowl using electric mixer and whisk, whip egg whites until foamy and slowly add sugar. Whip to a soft peak. Quickly fold whites into chocolate mixture and set aside.",
+      "Butter and flour eight cake rings, approximately 1 & 1/2 inches in diameter and 2 inches high. Place on a flat half cookie tray lined with baking paper. Spoon a 1/2-inch-thick layer of batter into each ring. Place one frozen ganache portion into center of each ring. Fill with remaining batter and smooth tops with spatula. Freeze until firm.",
+      "Preheat oven to 375°F. Bake frozen cakes until risen, tops cracked and ganache centers melted, approximately 15–19 minutes. Remove from oven and set aside. Cakes are fragile and will leak if moved too soon. Serve with remaining ganache and ice cream, topped with chocolate shavings, whipped cream and fresh raspberries."
+    ],
+    "notes": "Continued onto PDF page 85. Ganache on PDF page 86.",
+    "pdf_pages": [84, 85],
+    "yield": "8 cakes"
+  },
+  {
+    "id": "sb-086-01",
+    "title": "Disney Chocolate Ganache",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 86,
+    "pdf_page": 86,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": [],
+      "cooking_method": ["boiled", "frozen"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": ["6 oz bittersweet chocolate", "5 oz heavy cream"],
+    "instructions": [
+      "Bring cream to boil in small saucepan. Add chocolate and remove from heat. Whisk until melted and smooth.",
+      "Pour into 8 portions of an ice cube tray. Freeze until firm. Use remaining as sauce."
+    ],
+    "notes": "For Disney Chocolate Cake on PDF pages 84–85."
+  },
+  {
+    "id": "sb-087-01",
+    "title": "Fudge Pie",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 87,
+    "pdf_page": 87,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "1 stick butter",
+      "2 squares unsweetened chocolate (1 oz)",
+      "1 cup sugar",
+      "2 eggs, room temperature and beaten",
+      "1/2 cup flour",
+      "1 tsp vanilla",
+      "1/2 cup nuts"
+    ],
+    "instructions": [
+      "Melt chocolate squares in microwave, add melted butter and mix well. Add sugar and eggs one at a time, blending well.",
+      "Add flour and vanilla, mix well. Stir in nuts. Spray pie pan, fill and bake at 325°F for 30 minutes. Serve warm with ice cream."
+    ],
+    "notes": "ElRay Covey (verify spelling)."
+  },
+  {
+    "id": "sb-088-01",
+    "title": "Neiman Marcus Cookies",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 88,
+    "pdf_page": 88,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert", "cookie"],
+    "ingredients": [
+      "2 cups butter",
+      "4 cups flour",
+      "2 tsp soda",
+      "2 cups sugar",
+      "5 cups blended oatmeal",
+      "24 oz chocolate chips",
+      "2 cups brown sugar",
+      "1 tsp salt",
+      "1 (8 oz) Hershey bar",
+      "4 eggs, room temperature",
+      "2 tsp baking powder",
+      "3 cups chopped nuts",
+      "2 tsp vanilla"
+    ],
+    "instructions": [
+      "Measure oatmeal and blend to a fine powder. Cream butter and both sugars. Add eggs and vanilla. Mix with flour, oatmeal, salt, baking powder and soda.",
+      "Add chocolate chips, Hershey bar and nuts. Roll into balls and place two inches apart on cookie sheet. Bake at 375°F for 10 minutes."
+    ],
+    "notes": "See PDF page 81 for version with 2 cups nuts.",
+    "yield": "112 cookies"
+  },
+  {
+    "id": "sb-089-01",
+    "title": "Brownie Sheet Cake - Texas Sheet Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 89,
+    "pdf_page": 89,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked", "boiled"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "1 cup water",
+      "2 sticks butter",
+      "1/4 cup cocoa",
+      "2 cups flour",
+      "2 cups sugar",
+      "1/8 tsp salt",
+      "1 tsp soda",
+      "1 tsp cinnamon",
+      "2 eggs",
+      "1/2 cup buttermilk",
+      "1 tsp vanilla",
+      "Frosting: 1/3 cup buttermilk",
+      "1 stick butter",
+      "1/4 cup cocoa",
+      "1 box powdered sugar",
+      "1 cup chopped pecans",
+      "1 tsp vanilla"
+    ],
+    "instructions": [
+      "Heat water, butter and cocoa to boiling. Add to dry ingredients and blend well. Stir in beaten eggs, buttermilk and vanilla.",
+      "Pour into greased 15 & 1/2 x 10 & 1/2 inch jelly roll pan. Bake 400°F for 20 minutes.",
+      "For frosting, heat buttermilk, butter and cocoa to boiling. Pour over powdered sugar, add pecans and vanilla. Spread frosting on cake while still hot."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-090-01",
+    "title": "Snickerdoodles",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 90,
+    "pdf_page": 90,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert", "cookie"],
+    "ingredients": [
+      "1 cup soft shortening",
+      "1 & 1/2 cups sugar",
+      "2 eggs, beaten",
+      "2 & 3/4 cups flour",
+      "2 tsp cream of tartar",
+      "1 tsp soda",
+      "1 tsp salt",
+      "Coating: 2 tbsp sugar",
+      "1 tsp cinnamon"
+    ],
+    "instructions": [
+      "Cream shortening, sugar and eggs. Stir in dry ingredients. Mix and roll into balls. Bake plain for decorating or roll in sugar and cinnamon. Bake at 350°F."
+    ],
+    "notes": "See PDF pages 68–69. No baking time recorded."
+  },
+  {
+    "id": "sb-091-01",
+    "title": "Applesauce Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 91,
+    "pdf_page": 91,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "1/2 cup shortening",
+      "1 & 1/2 cups sugar",
+      "2 eggs, beaten",
+      "1/2 can applesauce",
+      "2 cups flour",
+      "1/4 tsp salt",
+      "1/2 tsp soda",
+      "1 tsp baking powder",
+      "1 tsp cinnamon",
+      "1 cup chopped nuts",
+      "1 cup raisins"
+    ],
+    "instructions": [
+      "Cream shortening, sugar and eggs, add applesauce. Sift flour, soda, baking powder, cinnamon and salt together.",
+      "Mix all ingredients and add raisins and nuts. Bake 350°F for 30–40 minutes."
+    ],
+    "notes": "Mother's recipe. Double for Bundt pan. Can size not specified."
+  },
+  {
+    "id": "sb-092-01",
+    "title": "Apple Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 92,
+    "pdf_page": 92,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert", "verify"],
+    "ingredients": [
+      "3/4 cup shortening",
+      "1 & 1/2 cups sugar",
+      "3 eggs",
+      "1/4 cup strong cold coffee",
+      "2 & 1/2 cups flour",
+      "1 & 1/2 tsp cinnamon",
+      "1/2 tsp cloves",
+      "1/2 tsp salt",
+      "1/2 tsp soda",
+      "1 cup raisins",
+      "1 cup nuts",
+      "1 & 1/2 cups chopped apple"
+    ],
+    "instructions": [
+      "Cream shortening and sugar, add eggs and coffee. Sift flour, cinnamon, cloves, salt and soda.",
+      "Mix together and add raisins, nuts and apples. Bake at 350°F for 1 hour."
+    ],
+    "notes": "(verify) Cloves may read 1/2 tsp; faint."
+  },
+  {
+    "id": "sb-093-01",
+    "title": "Fresh Pear Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 93,
+    "pdf_page": 93,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "dessert", "verify"],
+    "ingredients": [
+      "2 cups grated pears, skin on",
+      "2 cups sugar",
+      "1 cup Wesson oil",
+      "2 eggs",
+      "2 & 1/2 cups flour",
+      "1 tsp soda",
+      "1/2 tsp salt",
+      "1 tsp vanilla",
+      "1/2 cup nuts"
+    ],
+    "instructions": [
+      "Let pears and sugar stand 20 minutes. Beat remaining ingredients until thoroughly mixed. Add pear mixture.",
+      "Bake 1 hour at 350°F in greased and floured Bundt pan. Or use 3 small (8-inch) loaves or smaller and bake 50 minutes."
+    ],
+    "notes": "(verify) Flour amount overwritten."
+  },
+  {
+    "id": "sb-094-01",
+    "title": "Delish Pumpkin Bread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 94,
+    "pdf_page": 94,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["egg", "grain", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "bread"],
+    "ingredients": [
+      "3 & 1/3 cups flour",
+      "2 tsp soda",
+      "1/2 tsp salt",
+      "1 tsp cinnamon",
+      "3 cups sugar",
+      "4 eggs",
+      "1 cup cooking oil",
+      "1/3 cup water",
+      "1 No. 303 can pumpkin",
+      "Topping: 2 cups chopped nuts"
+    ],
+    "instructions": [
+      "Combine dry ingredients. Beat eggs well and add oil, water and pumpkin. Mix well. Combine dry and liquid ingredients.",
+      "Pour into two greased loaf pans. Sprinkle nuts on top. Bake at 350°F for 1 & 1/4 hours."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-095-01",
+    "title": "Golden Cadillac",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 95,
+    "pdf_page": 95,
+    "facets": {
+      "course_role": ["beverage"],
+      "primary_protein_base": [],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "handwritten", "beverage"],
+    "ingredients": [
+      "Equal parts white creme de cacao and Galliano",
+      "Equal portion half-and-half",
+      "Ice"
+    ],
+    "instructions": [
+      "Blend liqueurs with ice. While blending, add equal portion of half-and-half."
+    ],
+    "notes": "Printed clipping with handwritten note from Poor Red's Bar-B-Q in El Dorado, California: Yummy."
+  },
+  {
+    "id": "sb-095-02",
+    "title": "Brown Cow",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 95,
+    "pdf_page": 95,
+    "facets": {
+      "course_role": ["beverage"],
+      "primary_protein_base": [],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "beverage"],
+    "ingredients": [
+      "Equal parts dark creme de cacao and amaretto",
+      "Equal portion half-and-half",
+      "Ice"
+    ],
+    "instructions": [
+      "Blend liqueurs with ice. While blending, add equal portion of half-and-half."
+    ],
+    "notes": "Source Poor Red's, Sacramento Bee."
+  },
+  {
+    "id": "sb-096-01",
+    "title": "Freezer Bag Omelets",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 96,
+    "pdf_page": 96,
+    "facets": {
+      "course_role": ["main"],
+      "primary_protein_base": ["pork", "egg", "cheese", "vegetable"],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["printed", "main", "verify"],
+    "ingredients": [
+      "2 large or extra-large eggs per person",
+      "Cheese, ham, onion, green pepper, tomato, hash browns, salsa or other fillings"
+    ],
+    "instructions": [
+      "Original clipping: have each guest write name on bag, crack 2 eggs into bag and shake to combine. Add desired fillings, shake, remove air and seal.",
+      "Original clipping calls for boiling bags for 13 minutes, 6–8 bags in large pot, then opening to serve."
+    ],
+    "notes": "Historical transcription only; (verify) cooking method and container suitability before using. Serve with fresh fruit and coffee cake."
+  },
+  {
+    "id": "sb-097-01",
+    "title": "Mexican Corn Bread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 97,
+    "pdf_page": 97,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["cheese", "grain", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "bread"],
+    "ingredients": [
+      "1 cup yellow cornmeal",
+      "2 tbsp flour",
+      "1/2 tsp salt",
+      "1 tbsp sugar",
+      "1/2 tsp soda",
+      "2/3 cup buttermilk",
+      "2 tbsp pimiento",
+      "3 green chili peppers, chopped",
+      "1/4 cup cooking oil",
+      "1 (8 & 3/4 oz) can whole kernel corn, drained",
+      "1 cup grated cheddar"
+    ],
+    "instructions": [
+      "Mix ingredients together. Pour into greased 8-inch square pan and bake 400°F for 35 minutes."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-098-01",
+    "title": "Ocean Bay Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 98,
+    "pdf_page": 98,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["seafood", "cheese", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "salad"],
+    "ingredients": [
+      "2 (7 & 1/2 oz) cans crabmeat, flaked and drained",
+      "1 cup chopped cooked shrimp",
+      "3/4 cup mayonnaise",
+      "1/2 cup chopped green pepper",
+      "2 tbsp finely chopped onion",
+      "2 tbsp finely chopped pimiento",
+      "1 tsp Worcestershire sauce",
+      "1/2 tsp salt",
+      "1 (10 & 3/4 oz) can cheddar cheese soup"
+    ],
+    "instructions": [
+      "Place all ingredients in electric skillet in order given. Mix well. Cover and cook at 250°F for 25–30 minutes."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-099-01",
+    "title": "Anti-Inflammatory Turmeric Milk",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 99,
+    "pdf_page": 99,
+    "facets": {
+      "course_role": ["beverage"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "beverage", "verify"],
+    "ingredients": [
+      "2 cups plain coconut milk",
+      "2 tsp turmeric",
+      "1/2 tsp cinnamon",
+      "Black pepper",
+      "1 tsp raw honey",
+      "1/4 tsp ginger powder"
+    ],
+    "instructions": ["Blend well, heat slowly 3–5 minutes."],
+    "notes": "Title as written; not a medical claim. (verify) Ginger fraction faint."
+  },
+  {
+    "id": "sb-102-01",
+    "title": "Cafe Mexicana",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 102,
+    "pdf_page": 102,
+    "facets": {
+      "course_role": ["beverage"],
+      "primary_protein_base": [],
+      "cooking_method": ["boiled"]
+    },
+    "tags": ["handwritten", "beverage"],
+    "ingredients": [
+      "3/4 cup Taster's Choice coffee",
+      "2 cups Coffee-mate",
+      "1 cup Nestle's Quik",
+      "1/2 cup sugar",
+      "1 tsp cinnamon"
+    ],
+    "instructions": [
+      "Mix all ingredients. Add mix to 8 oz boiling water to taste."
+    ],
+    "notes": "Dana. Nice for holiday gifts."
+  },
+  {
+    "id": "sb-103-01",
+    "title": "Vanilla Sour Cream Fluff",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 103,
+    "pdf_page": 103,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": [],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["handwritten", "dessert"],
+    "ingredients": [
+      "1 (3 & 5/8–3 & 3/4 oz) package instant vanilla pudding",
+      "2 cups cold milk",
+      "1 cup dairy sour cream"
+    ],
+    "instructions": [
+      "Add pudding mix to cold milk in mixing bowl. Slowly beat with rotary beater until well blended, 1–2 minutes. Fold in sour cream. Chill thoroughly."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-104-01",
+    "title": "Very Refreshing Punch",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 104,
+    "pdf_page": 104,
+    "facets": {
+      "course_role": ["beverage"],
+      "primary_protein_base": ["fruit"],
+      "cooking_method": ["boiled", "frozen"]
+    },
+    "tags": ["handwritten", "beverage", "verify"],
+    "ingredients": [
+      "6 cups boiling water",
+      "2 cups sugar",
+      "1 large package Jell-O (for color)",
+      "1 (46 oz) can pineapple juice",
+      "1 small can frozen lemon juice (in squeeze bottle)",
+      "1 small bottle almond extract",
+      "2 (32 oz) chilled ginger ale or soft drink"
+    ],
+    "instructions": [
+      "Dissolve sugar in boiling water. Stir in Jell-O. Add pineapple juice, frozen lemon juice and almond extract. Mix and set aside.",
+      "When cooled, freeze. Remove 2 hours before serving and add ginger ale."
+    ],
+    "notes": "(verify) Lemon juice packaging and almond extract amount.",
+    "yield": "50 cups"
+  },
+  {
+    "id": "sb-105-01",
+    "title": "Crackers",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 105,
+    "pdf_page": 105,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["handwritten", "appetizer", "verify"],
+    "ingredients": [
+      "1 package (sleeve) saltines",
+      "1/2 heaping tbsp crushed red pepper",
+      "1 & 1/2 cups oil",
+      "2 packages Hidden Valley dressing mix"
+    ],
+    "instructions": [
+      "Place in sealed container and turn every hour for 12 hours."
+    ],
+    "notes": "(verify) Original asks whether 2 different kinds of dressing mix; cracker count and oil amount should be checked."
+  },
+  {
+    "id": "sb-106-01",
+    "title": "Basic Sugar Cookie Dough",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 106,
+    "pdf_page": 106,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "dessert", "cookie"],
+    "ingredients": [
+      "2 eggs",
+      "2/3 cup soft shortening",
+      "2/3 cup soft margarine",
+      "1 & 1/2 cups sugar",
+      "3 & 1/2 cups flour",
+      "2 tsp baking powder",
+      "1 tsp salt",
+      "2 tsp vanilla"
+    ],
+    "instructions": [
+      "Beat eggs slightly in large electric mixer bowl. Add remaining ingredients and mix on low until dough gathers together, about 2 minutes. Form into ball. Cut into 4 equal parts for four kinds of cookies."
+    ],
+    "notes": "Variations on PDF pages 106–107.",
+    "pdf_pages": [106, 107]
+  },
+  {
+    "id": "sb-106-02",
+    "title": "Chocolate Chip Cookies",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 106,
+    "pdf_page": 106,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": [],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert", "cookie"],
+    "ingredients": [
+      "1/4 batch Basic Sugar Cookie Dough (PDF page 106)",
+      "1/3 cup brown sugar",
+      "1 tbsp water",
+      "1/2 cup semisweet chocolate pieces",
+      "1/2 cup chopped pecans"
+    ],
+    "instructions": [
+      "Place dough in mixer bowl",
+      "add remaining ingredients. Mix slowly until blended. Drop by teaspoonfuls onto ungreased baking sheet. Bake 8–10 minutes at 375°F."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-107-01",
+    "title": "Cinnamon Balls",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 107,
+    "pdf_page": 107,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": [],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "1/4 batch Basic Sugar Cookie Dough (PDF page 106)",
+      "2 tbsp finely chopped pecans",
+      "2 tsp sugar",
+      "2 tsp cinnamon"
+    ],
+    "instructions": [
+      "Mold dough into 1-inch balls. Roll in mixture of pecans, sugar and cinnamon. Place 2 inches apart on ungreased baking sheet. Bake 8–10 minutes at 375°F."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-107-02",
+    "title": "Date Cookies",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 107,
+    "pdf_page": 107,
+    "facets": {
+      "course_role": ["dessert", "cookie"],
+      "primary_protein_base": [],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert", "cookie"],
+    "ingredients": [
+      "1/4 batch Basic Sugar Cookie Dough (PDF page 106)",
+      "1/2 cup chopped dates",
+      "1/2 cup chopped pecans",
+      "1 tbsp water"
+    ],
+    "instructions": [
+      "Place dough in mixer bowl, add remaining ingredients. Mix on slow speed until blended. Drop by teaspoonfuls on ungreased sheet. Bake at 375°F 8–10 minutes."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-107-03",
+    "title": "Pecan Squares",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 107,
+    "pdf_page": 107,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "1/4 batch Basic Sugar Cookie Dough (PDF page 106)",
+      "1 cup brown sugar",
+      "1 egg",
+      "1 cup chopped pecans",
+      "2 tbsp flour"
+    ],
+    "instructions": [
+      "Spread dough in greased and floured 8x8x2-inch pan. Bake 375°F 8–10 minutes. Remove from oven.",
+      "Spread mixture of brown sugar, egg, pecans and flour over dough. Bake at 375°F 20–25 minutes longer. Cool and cut into 2-inch squares."
+    ],
+    "notes": "",
+    "yield": "16 squares"
+  },
+  {
+    "id": "sb-108-01",
+    "title": "Orange Carrot Cake",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 108,
+    "pdf_page": 108,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "cheese", "grain", "vegetable", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "handwritten", "dessert", "verify"],
+    "ingredients": [
+      "3 cups flour, divided",
+      "2 cups sugar",
+      "1 cup shredded coconut",
+      "1 & 1/4 cups vegetable oil",
+      "3 eggs",
+      "2 tsp vanilla",
+      "1 (11 oz) can mandarin oranges, undrained",
+      "2 & 1/2 tsp baking soda",
+      "2 & 1/2 tsp cinnamon",
+      "1 tsp salt",
+      "2 cups shredded carrots",
+      "Frosting: 3 tbsp softened butter or margarine",
+      "1 (8 oz) package cream cheese, softened",
+      "1 tsp orange extract (crossed out)",
+      "2 tbsp orange juice concentrate",
+      "2 cups powdered sugar"
+    ],
+    "instructions": [
+      "Blend 1 & 1/2 cups flour, sugar, coconut, oil, eggs, vanilla and mandarin oranges on high for 30 seconds. Add remaining flour, baking soda, cinnamon and salt",
+      "blend medium speed 45 seconds. Scrape bowl and stir in carrots.",
+      "Pour into greased 9x13 or two greased and floured 10-inch round pans. Bake at 350°F for 45–50 minutes (35–45 for rounds) until done. Cool completely",
+      "cool rounds 10 minutes before removing to racks.",
+      "For frosting, cream butter and cream cheese until smooth. Add remaining ingredients and blend. Frost cooled cake. Garnish with drained mandarin oranges if desired."
+    ],
+    "notes": "Mystic Mountain Memories. Handwriting over crossed-out orange extract appears to read orange zest (verify). Add more powdered sugar for stiffer frosting."
+  },
+  {
+    "id": "sb-109-01",
+    "title": "Joyce Lynn's Muffins",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 109,
+    "pdf_page": 109,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "bread", "verify"],
+    "ingredients": [
+      "2 eggs, slightly beaten",
+      "1 scant cup brown sugar",
+      "1/2 cup flour",
+      "1/3 tsp salt",
+      "1 cup chopped nuts",
+      "1/4 tsp baking powder"
+    ],
+    "instructions": [
+      "Mix together all ingredients. Bake at 400°F for 10 minutes. Remove tiny muffins at once."
+    ],
+    "notes": "Delicious with fruit plate; freeze well. (verify) Salt fraction.",
+    "yield": "24 tiny muffins"
+  },
+  {
+    "id": "sb-110-01",
+    "title": "Very Best Pumpkin Bread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 110,
+    "pdf_page": 110,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["egg", "grain", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "bread"],
+    "ingredients": [
+      "3 & 1/3 cups flour",
+      "2 tsp soda",
+      "1/2 tsp salt",
+      "1 tsp cinnamon",
+      "3 cups sugar",
+      "1/2 cup chopped nuts for topping",
+      "4 eggs, room temperature",
+      "1 cup cooking oil",
+      "1/3 cup water",
+      "1 No. 303 can pumpkin (2 cups)"
+    ],
+    "instructions": [
+      "Combine dry ingredients. Beat eggs well, add oil, water and pumpkin",
+      "mix well.",
+      "Mix dry and liquid ingredients. Pour into two greased and floured 9 & 1/2 x 5 & 1/2 x 2 & 3/4 inch loaf pans. Sprinkle nuts on top before baking. Bake at 350°F for 60–80 minutes."
+    ],
+    "notes": ""
+  },
+  {
+    "id": "sb-111-01",
+    "title": "Berry Best Muffins",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 111,
+    "pdf_page": 111,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["handwritten", "bread", "verify"],
+    "ingredients": [
+      "1 cup butter",
+      "2 cups sugar",
+      "4 eggs",
+      "2 tsp vanilla",
+      "4 cups flour",
+      "1 cup milk",
+      "4 tsp baking powder",
+      "1 tsp salt",
+      "4–5 & 1/2 cups fresh or frozen blueberries, blackberries, raspberries",
+      "Sugar for topping"
+    ],
+    "instructions": [
+      "If using frozen fruit, partially thaw and dust with flour. Rinse, drain and dust fresh berries with flour before folding in.",
+      "Cream butter and sugar. Add eggs one at a time and vanilla. Blend thoroughly. Combine flour, baking powder and salt",
+      "alternately add flour mixture and milk to first mixture. Blend, then fold in berries.",
+      "Grease muffin tins, including beyond rims. Heap batter to top of cups. Sprinkle generously with sugar. Bake in preheated 425°F oven 10 minutes, reduce temperature to 375°F for 15 minutes until done in centers and golden on top."
+    ],
+    "notes": "(verify) Berry range.",
+    "yield": "16–18 muffins"
+  },
+  {
+    "id": "sb-112-01",
+    "title": "Sausage & Rice Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 112,
+    "pdf_page": 112,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": ["pork", "poultry", "grain", "vegetable"],
+      "cooking_method": ["baked", "boiled", "sauteed"]
+    },
+    "tags": ["printed", "main", "casserole"],
+    "ingredients": [
+      "1 lb sausage, browned",
+      "1 cup celery, chopped",
+      "1/2 cup onion, chopped",
+      "1/2 cup fresh mushrooms, chopped",
+      "1 cup long-grain rice",
+      "4 & 1/2 cups water",
+      "1 & 1/2–2 packages chicken noodle soup mix",
+      "1/2 cup toasted slivered almonds",
+      "Oleo for sautéing"
+    ],
+    "instructions": [
+      "Saute celery, onions and mushrooms in oleo. Boil rice and water until soupy, not done. Add soup mix to rice.",
+      "Mix all ingredients and pour into 2-quart casserole. Bake 350°F for 1 hour."
+    ],
+    "notes": "Freezes well."
+  },
+  {
+    "id": "sb-113-01",
+    "title": "Cucumber and Lemony Dill Cream Cheese Tea Sandwiches",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 113,
+    "pdf_page": 113,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["cheese", "grain", "vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "appetizer"],
+    "ingredients": [
+      "4 oz cream cheese, room temperature",
+      "2 tbsp chopped fresh dill",
+      "Zest and juice of 1 lemon",
+      "Kosher salt and freshly ground black pepper",
+      "6 slices good-quality white bread",
+      "1/3 large English seedless cucumber (about 4 inches), thinly sliced"
+    ],
+    "instructions": [
+      "Combine cream cheese, dill, lemon zest and juice in small bowl. Season with salt and pepper.",
+      "Spread a thin layer on all bread slices. Arrange cucumber slices in rows on 3 slices. Top with remaining bread and cut into quarters. Serve immediately."
+    ],
+    "notes": "Melissa D'Arabian. Prep 10 minutes; remove crusts if desired. Duplicate PDF page 114.",
+    "pdf_pages": [113, 114],
+    "yield": "12 tea sandwiches"
+  },
+  {
+    "id": "sb-115-01",
+    "title": "Dried Cherry Almond Scones",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 115,
+    "pdf_page": 115,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["grain", "fruit"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "bread"],
+    "ingredients": [
+      "3 cups all-purpose flour",
+      "1 cup sugar",
+      "1 tbsp baking powder",
+      "1 lemon, zested",
+      "Pinch salt",
+      "1/2 tsp ground cinnamon",
+      "1 & 1/2 sticks cold butter, cut into pea-sized pieces",
+      "1 cup dried cherries",
+      "1/2 cup toasted sliced almonds",
+      "1/2 cup heavy cream",
+      "Turbinado sugar for garnish",
+      "Honey butter (see separate entry)"
+    ],
+    "instructions": [
+      "Preheat oven to 375°F. Combine flour, sugar, lemon zest, baking powder, salt and cinnamon. Rub butter into dry ingredients until coarse meal forms. Add cherries and almonds",
+      "combine cream into mixture.",
+      "Form dough into 1-inch thick disk, cut 6 wedges, sprinkle generously with turbinado sugar. Transfer to parchment-lined sheet pan and bake 17–18 minutes, turning pan halfway through. Serve warm with honey butter."
+    ],
+    "notes": "Anne Burrell. Prep 25 minutes. Duplicate on PDF page 118.",
+    "pdf_pages": [115, 118],
+    "yield": "6 scones"
+  },
+  {
+    "id": "sb-115-02",
+    "title": "Honey Butter",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 115,
+    "pdf_page": 115,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["fruit"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["printed", "side"],
+    "ingredients": [
+      "1/2 pint cold heavy cream",
+      "2 tbsp honey",
+      "1 orange, zested"
+    ],
+    "instructions": [
+      "Whip ingredients using stand mixer whisk on high until cream clumps and turns light yellow. Continue until butter forms and buttermilk separates. Scrape sides and mix until one lump of butter. Store in clean container in refrigerator."
+    ],
+    "notes": "For Dried Cherry Almond Scones. PDF page 118 contains beginning of duplicate recipe.",
+    "pdf_pages": [115, 118]
+  },
+  {
+    "id": "sb-116-01",
+    "title": "Sweetheart's Strawberry Spinach Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 116,
+    "pdf_page": 116,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "handwritten", "salad", "verify"],
+    "ingredients": [
+      "8–10 cups spinach leaves, stems removed and torn",
+      "1 pint strawberries, sliced",
+      "Dressing: 1/2 cup sugar (adjust to preference)",
+      "2 tbsp sesame seeds",
+      "1 tbsp poppy seeds",
+      "1 & 1/2 tsp grated onion, optional",
+      "1/4 tsp Worcestershire sauce",
+      "1/4 tsp paprika",
+      "1 cup olive oil",
+      "1/3 cup red wine vinegar"
+    ],
+    "instructions": [
+      "Wash spinach and remove grit and stems. Slice strawberries vertically into halves or fourths, or V-cut into heart shapes. Toss with spinach.",
+      "Blend dressing ingredients. Serve at table to spoon over strawberries and spinach."
+    ],
+    "notes": "Recipe from Judy Brower, First Baptist Church, Elk City. Handwritten note says oil and red wine vinegar will thicken in refrigerator. (verify) Oil amount.",
+    "yield": "6–10 servings"
+  },
+  {
+    "id": "sb-117-02",
+    "title": "Pecan Pie Muffins",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 117,
+    "pdf_page": 117,
+    "facets": {
+      "course_role": ["dessert"],
+      "primary_protein_base": ["egg", "grain"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "dessert"],
+    "ingredients": [
+      "1 cup packed brown sugar",
+      "1/2 cup flour",
+      "1 cup chopped pecans",
+      "2/3 cup butter (no substitutes), melted",
+      "2 eggs, beaten"
+    ],
+    "instructions": [
+      "Combine sugar, flour and pecans. Mix butter and eggs well with mixer. Stir into flour mixture just until moistened.",
+      "Fill greased/floured or paper-lined muffin cups two-thirds full. Bake 350°F 20–25 minutes or until done. Remove immediately to cool on racks."
+    ],
+    "notes": "",
+    "yield": "30 mini muffins or 12 large"
+  },
+  {
+    "id": "sb-119-01",
+    "title": "Veg-All Casserole",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 119,
+    "pdf_page": 119,
+    "facets": {
+      "course_role": ["main", "casserole"],
+      "primary_protein_base": ["cheese", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "main", "casserole"],
+    "ingredients": [
+      "2 cans Veg-All, drained",
+      "2 cups shredded cheddar",
+      "1 large can French's onion rings",
+      "Mayonnaise to mix"
+    ],
+    "instructions": [
+      "Spray Pyrex with oil, put a layer of onion rings down. Combine vegetables, cheese and mayonnaise and spread over onions. Top with another layer of onion rings.",
+      "Bake covered at 350°F for 35–45 minutes. Uncover last 5 minutes to brown onion rings."
+    ],
+    "notes": "Jenny. Double or triple according to group size."
+  },
+  {
+    "id": "sb-120-01",
+    "title": "Cathy's Broccoli Slaw",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 120,
+    "pdf_page": 120,
+    "facets": {
+      "course_role": ["side"],
+      "primary_protein_base": ["vegetable", "fruit"],
+      "cooking_method": []
+    },
+    "tags": ["printed", "side", "incomplete-directions"],
+    "ingredients": [
+      "1 (12 oz) package broccoli slaw",
+      "1 cup red seedless grapes, halved",
+      "1 Granny Smith apple, diced unpeeled",
+      "1 cup Vidalia onion or poppy seed dressing (used about 1/2 cup)",
+      "2 oranges, peeled and sectioned",
+      "Toasted chopped pecans"
+    ],
+    "instructions": [],
+    "notes": "Cathy used Virginia Brand Vidalia Onion Burgundy Poppy Seed dressing from H-E-B. No directions recorded."
+  },
+  {
+    "id": "sb-121-01",
+    "title": "Nest Mess Salad",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 121,
+    "pdf_page": 121,
+    "facets": {
+      "course_role": ["salad"],
+      "primary_protein_base": ["vegetable"],
+      "cooking_method": ["no-bake"]
+    },
+    "tags": ["printed", "salad", "verify"],
+    "ingredients": [
+      "Coleslaw mix",
+      "Romaine lettuce",
+      "Chopped tomatoes",
+      "Chopped celery",
+      "Shredded Parmesan",
+      "Marzetti coleslaw dressing",
+      "Cardini's Caesar dressing"
+    ],
+    "instructions": [
+      "Use 1/4 part coleslaw dressing to 1/2 or 3/4 part Caesar dressing",
+      "use more coleslaw dressing for sweeter taste. Mix all together to taste."
+    ],
+    "notes": "From Cayman. Amounts according to size of group. (verify) Dressing proportions as printed."
+  },
+  {
+    "id": "sb-122-01",
+    "title": "Broccoli Cornbread",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 122,
+    "pdf_page": 122,
+    "facets": {
+      "course_role": ["bread"],
+      "primary_protein_base": ["egg", "cheese", "vegetable"],
+      "cooking_method": ["baked"]
+    },
+    "tags": ["printed", "bread"],
+    "ingredients": [
+      "1 (10 oz) package frozen broccoli, thawed and well drained",
+      "2 boxes Jiffy cornbread mix",
+      "2 sticks melted butter",
+      "4 eggs",
+      "1 (8 oz) cottage cheese",
+      "1/4–1/2 cup onion, optional"
+    ],
+    "instructions": [
+      "Heat oven to 350°F. Spray 9x13 pan with Pam. Mix cornbread mix with butter, broccoli, cottage cheese and onion. Add beaten eggs last.",
+      "Pour into pan and bake 30–35 minutes until edges golden brown."
+    ],
+    "notes": "Becki Goss Shepherd."
+  },
+  {
+    "id": "sb-123-01",
+    "title": "Texas Caviar",
+    "source": "Susan Branch Recipe Book.pdf",
+    "page": 123,
+    "pdf_page": 123,
+    "facets": {
+      "course_role": ["appetizer"],
+      "primary_protein_base": ["legume", "vegetable"],
+      "cooking_method": ["chilled"]
+    },
+    "tags": ["printed", "appetizer"],
+    "ingredients": [
+      "3 cans black-eyed peas",
+      "2 tomatoes",
+      "1 green pepper, finely chopped",
+      "1 purple onion, chopped",
+      "3–4 jalapenos, seeded and chopped (author used half of one)",
+      "5 cloves garlic, minced",
+      "3 avocados, chopped",
+      "1/2 cup chopped cilantro (author used much less)",
+      "Salt and pepper to taste",
+      "1 small bottle Kraft Italian dressing"
+    ],
+    "instructions": [
+      "Drain peas. Mix all ingredients, add dressing and stir. Cover and refrigerate. Best made 24 hours before serving.",
+      "Author recommends stirring ingredients except avocados together, then gently folding avocados in last."
+    ],
+    "notes": "Kay Cherry. Pre-chopped green pepper and purple onion can be chopped finer."
+  }
+]
