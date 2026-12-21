@@ -32,6 +32,9 @@ jobs:
         run: npm ci
 
       - name: Build website
+        env:
+          VITE_TURNSTILE_SITE_KEY: ${{ vars.VITE_TURNSTILE_SITE_KEY }}
+          VITE_SUBMISSION_API_URL: ${{ vars.VITE_SUBMISSION_API_URL }}
         run: npm run build
 
       - name: Configure Pages

@@ -1,3 +1,11 @@
+export type VisitorProfile = { username: string; email: string }
+
+export interface SubmissionModalProps {
+  recipe: Recipe
+  visitor: VisitorProfile
+  onClose: () => void
+}
+
 export type Recipe = {
   id: string
   title: string

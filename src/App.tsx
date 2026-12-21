@@ -14,7 +14,9 @@ import {
 import sunflowerCover from "../images/sunflowerSampler.jpg";
 import susanBranchCover from "../images/SusanBranch.jpg";
 import { books, courseRoles, getScanUrl, recipes } from "./data";
-import type { Recipe } from "./types";
+import SuggestCorrectionModal from "./components/SuggestCorrectionModal";
+import SubmitPhotoModal from "./components/SubmitPhotoModal";
+import type { Recipe, VisitorProfile } from "./types";
 
 type View = "transcription" | "scan";
 const bookCovers: Record<string, string> = {
@@ -25,8 +27,6 @@ const STORE_RECENTS = "family-table:recents";
 const STORE_LIKES = "family-table:likes";
 const STORE_LIKED = "family-table:liked";
 const STORE_VISITOR = "family-table:visitor";
-
-type VisitorProfile = { username: string; email: string };
 
 function getBookCover(source: string) {
   return bookCovers[source];
@@ -536,19 +536,17 @@ function RecipeDetail({
           </div>
         )}
       </div>
-      {showSuggest && (
-        <SuggestionModal
+      {showSuggest && visitor && (
+        <SuggestCorrectionModal
           recipe={recipe}
-          visitor={visitor!}
-          photoOnly={false}
+          visitor={visitor}
           onClose={closeSuggest}
         />
       )}
-      {showPhoto && (
-        <SuggestionModal
+      {showPhoto && visitor && (
+        <SubmitPhotoModal
           recipe={recipe}
-          visitor={visitor!}
-          photoOnly={true}
+          visitor={visitor}
           onClose={closePhoto}
         />
       )}
@@ -691,72 +689,6 @@ function SignIn({
         <p className="fine-print">
           Your temporary visitor identity is saved only in this browser in the
           current frontend scaffold.
-        </p>
-      </div>
-    </div>
-  );
-}
-function SuggestionModal({
-  recipe,
-  visitor,
-  photoOnly,
-  onClose,
-}: {
-  recipe: Recipe;
-  visitor: VisitorProfile;
-  photoOnly: boolean;
-  onClose: () => void;
-}) {
-  return (
-    <div className="modal-backdrop">
-      <div className="modal suggestion-modal edit-modal">
-        <button className="modal-close" onClick={onClose}>
-          <X size={18} />
-        </button>
-        <p className="eyebrow">
-          {photoOnly ? "Community photo" : "Recipe correction"}
-        </p>
-        <h2>{photoOnly ? "Share a dish photo" : "Suggest an edit"}</h2>
-        <p className="modal-intro">
-          {photoOnly
-            ? "Show us what you made. Your photo will be attached to "
-            : "Help us keep this recipe accurate. Your note will be attached to "}
-          <strong>{recipe.title}</strong>.
-        </p>
-        <div
-          className="visitor-identity"
-          aria-label="Signed-in visitor identity"
-        >
-          <div>
-            <span>Username</span>
-            <strong>{visitor.username}</strong>
-          </div>
-          <div>
-            <span>Email</span>
-            <strong>{visitor.email}</strong>
-          </div>
-        </div>
-        <div className="edit-form">
-          {!photoOnly && (
-            <label>
-              What should we correct?
-              <textarea placeholder="Tell us what you noticed…" />
-            </label>
-          )}
-          {photoOnly && (
-            <label className="share-photo-button">
-              <ImagePlus size={18} />
-              <span>Share a photo</span>
-              <input type="file" accept="image/*" />
-            </label>
-          )}
-          <button className="submit-button" onClick={onClose}>
-            {photoOnly ? "Submit photo" : "Send suggestion"} <Send size={16} />
-          </button>
-        </div>
-        <p className="fine-print">
-          Photos are reviewed privately and only approved images are added in a
-          future update.
         </p>
       </div>
     </div>
