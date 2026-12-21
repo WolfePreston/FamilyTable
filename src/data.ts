@@ -18,6 +18,22 @@ const sunflowerScans = import.meta.glob("../pdf_scans/sunflowerSampler/*.pdf", {
   query: "?url",
 }) as Record<string, string>
 
-export function getScanUrl(recipeId: string) {
-  return sunflowerScans[`../pdf_scans/sunflowerSampler/${recipeId}.pdf`]
+const susanBranchScans = import.meta.glob("../pdf_scans/susanBranch/*.pdf", {
+  eager: true,
+  import: "default",
+  query: "?url",
+}) as Record<string, string>
+
+export function getScanUrl(recipeId: string, source: string) {
+  const isSusanBranch = source.toLowerCase().includes("susan branch")
+  const folder = isSusanBranch ? "susanBranch" : "sunflowerSampler"
+  const scans = isSusanBranch ? susanBranchScans : sunflowerScans
+
+  const exactPath = `../pdf_scans/${folder}/${recipeId}.pdf`
+  if (scans[exactPath]) return scans[exactPath]
+
+  // Several recipes can share one source page. In that case the scan uses the
+  // page prefix (for example ss-009-01.pdf) while the recipe is ss-009-02.
+  const pagePrefix = recipeId.split("-").slice(0, 2).join("-")
+  return scans[`../pdf_scans/${folder}/${pagePrefix}-01.pdf`]
 }

@@ -598,7 +598,7 @@ function Transcription({ recipe }: { recipe: Recipe }) {
   );
 }
 function Scan({ recipe }: { recipe: Recipe }) {
-  const scanUrl = getScanUrl(recipe.id);
+  const scanUrl = getScanUrl(recipe.id, recipe.source);
 
   return (
     <section className="scan-view">
