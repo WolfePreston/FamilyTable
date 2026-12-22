@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
+import { addLike, getLikes } from "./services/appsScript";
+import { type ReactNode, useEffect, useMemo, useState } from "react";
 import {
   BookOpen,
   ChevronLeft,
@@ -24,8 +25,7 @@ const bookCovers: Record<string, string> = {
   "Susan Branch Recipe Book.pdf": susanBranchCover,
 };
 const STORE_RECENTS = "family-table:recents";
-const STORE_LIKES = "family-table:likes";
-const STORE_LIKED = "family-table:liked";
+const STORE_LIKED = "family-table:sheet-liked";
 const STORE_VISITOR = "family-table:visitor";
 
 function getBookCover(source: string) {
@@ -37,13 +37,6 @@ function readList(key: string): string[] {
     return JSON.parse(localStorage.getItem(key) ?? "[]");
   } catch {
     return [];
-  }
-}
-function readLikes(): Record<string, number> {
-  try {
-    return JSON.parse(localStorage.getItem(STORE_LIKES) ?? "{}");
-  } catch {
-    return {};
   }
 }
 function readVisitor(): VisitorProfile | null {
@@ -119,10 +112,11 @@ export default function App() {
   const [selected, setSelected] = useState<Recipe | null>(null);
   const [view, setView] = useState<View>("transcription");
   const [recents, setRecents] = useState<string[]>(readList(STORE_RECENTS));
-  const [likes, setLikes] = useState<Record<string, number>>(readLikes);
-  const [likedRecipes, setLikedRecipes] = useState<string[]>(
-    readList(STORE_LIKED),
-  );
+  const [likes, setLikes] = useState<Record<string, number>>({});
+  const [likesStatus, setLikesStatus] = useState<"loading" | "ready" | "failed">("loading");
+  const [likedRecipes, setLikedRecipes] = useState(() => readList(STORE_LIKED));
+  const [pendingLikes, setPendingLikes] = useState<string[]>([]);
+  const [likeError, setLikeError] = useState("");
   const [visitor, setVisitor] = useState<VisitorProfile | null>(readVisitor);
   const [showSuggest, setShowSuggest] = useState(false);
   const [showPhoto, setShowPhoto] = useState(false);
@@ -134,14 +128,25 @@ export default function App() {
     () => localStorage.setItem(STORE_RECENTS, JSON.stringify(recents)),
     [recents],
   );
-  useEffect(
-    () => localStorage.setItem(STORE_LIKES, JSON.stringify(likes)),
-    [likes],
-  );
-  useEffect(
-    () => localStorage.setItem(STORE_LIKED, JSON.stringify(likedRecipes)),
-    [likedRecipes],
-  );
+  useEffect(() => {
+    const controller = new AbortController();
+    getLikes(controller.signal).then((counts) => {
+      if (controller.signal.aborted) return;
+      setLikes(counts);
+      setLikesStatus("ready");
+    }).catch(() => {
+      if (!controller.signal.aborted) setLikesStatus("failed");
+    });
+    return () => controller.abort();
+  }, []);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(STORE_LIKED, JSON.stringify(likedRecipes));
+    } catch {
+      // Keep confirmed likes in memory when browser storage is unavailable.
+    }
+  }, [likedRecipes]);
 
   const results = useMemo(
     () =>
@@ -183,16 +188,44 @@ export default function App() {
     );
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
-  function toggleLike(id: string) {
-    const alreadyLiked = likedRecipes.includes(id);
-    setLikedRecipes((current) =>
-      alreadyLiked ? current.filter((item) => item !== id) : [...current, id],
-    );
-    setLikes((current) => ({
-      ...current,
-      [id]: Math.max(0, (current[id] ?? 0) + (alreadyLiked ? -1 : 1)),
-    }));
+  async function likeRecipe(id: string) {
+    if (pendingLikes.includes(id) || likedRecipes.includes(id)) return;
+    setPendingLikes((current) => [...current, id]);
+    setLikeError("");
+    try {
+      const count = await addLike(id);
+      setLikes((current) => ({ ...current, [id]: count }));
+      setLikedRecipes((current) => [...current, id]);
+    } catch {
+      setLikeError("Could not confirm your like. Refresh to check the count.");
+    } finally {
+      setPendingLikes((current) => current.filter((item) => item !== id));
+    }
   }
+
+  function likeButton(id: string) {
+    const liked = likedRecipes.includes(id);
+    const pending = pendingLikes.includes(id);
+    const count = likesStatus === "ready" ? likes[id] ?? 0 : "—";
+    const label = liked ? "Already liked" : pending ? "Saving like" : "Like recipe";
+    return (
+      <button
+        className={liked ? "favorite active" : "favorite"}
+        aria-label={label + ", " + count + " likes"}
+        disabled={liked || pending || likesStatus !== "ready"}
+        onClick={() => likeRecipe(id)}
+      >
+        <Heart size={17} fill={liked ? "currentColor" : "none"} />
+        <span>{pending ? "…" : count}</span>
+      </button>
+    );
+  }
+
+  const likesNotice = likesStatus === "failed"
+    ? "Likes are unavailable. Refresh to try again."
+    : likeError;
+  const notice = likesNotice && <p className="likes-notice" role="alert">{likesNotice}</p>;
+
   function selectBook(nextBook: string) {
     setBook(nextBook);
     setTag("All types");
@@ -218,9 +251,13 @@ export default function App() {
     setPendingSuggestion(false);
     setPendingPhoto(false);
   }
-  function completeVisitorSignIn(profile: VisitorProfile) {
+  function updateVisitor(profile: VisitorProfile | null) {
     setVisitor(profile);
-    localStorage.setItem(STORE_VISITOR, JSON.stringify(profile));
+    if (profile) localStorage.setItem(STORE_VISITOR, JSON.stringify(profile));
+    else localStorage.removeItem(STORE_VISITOR);
+  }
+  function completeVisitorSignIn(profile: VisitorProfile) {
+    updateVisitor(profile);
     setShowSignIn(false);
     if (pendingSuggestion) {
       setShowSuggest(true);
@@ -235,17 +272,17 @@ export default function App() {
   if (selected)
     return (
       <>
+        {notice}
         <RecipeDetail
           recipe={selected}
           view={view}
           setView={setView}
-          liked={likedRecipes.includes(selected.id)}
-          likeCount={likes[selected.id] ?? 0}
+          likeControl={likeButton(selected.id)}
           onBack={() => setSelected(null)}
-          onLike={() => toggleLike(selected.id)}
           onSuggest={requestSuggestion}
           onPhoto={requestPhoto}
           visitor={visitor}
+          onVisitorChange={updateVisitor}
           showSuggest={showSuggest}
           closeSuggest={() => setShowSuggest(false)}
           showPhoto={showPhoto}
@@ -262,6 +299,7 @@ export default function App() {
 
   return (
     <main>
+      {notice}
       <header className="site-header">
         <div className="brand-mark">
           <Leaf size={18} /> <span>Family Table</span>
@@ -276,9 +314,7 @@ export default function App() {
           Find the recipe
           <br />
         </h1>
-        <p className="hero-copy">
-          Search across the cookbooks for the measurements and notes.
-        </p>
+
         <div className="search-wrap">
           <Search size={21} />
           <input
@@ -341,10 +377,8 @@ export default function App() {
               <RecipeCard
                 key={recipe.id}
                 recipe={recipe}
-                liked={likedRecipes.includes(recipe.id)}
-                likeCount={likes[recipe.id] ?? 0}
+                likeControl={likeButton(recipe.id)}
                 onOpen={() => openRecipe(recipe)}
-                onLike={() => toggleLike(recipe.id)}
               />
             ))}
             {!results.length && (
@@ -390,16 +424,12 @@ export default function App() {
 
 function RecipeCard({
   recipe,
-  liked,
-  likeCount,
+  likeControl,
   onOpen,
-  onLike,
 }: {
   recipe: Recipe;
-  liked: boolean;
-  likeCount: number;
+  likeControl: ReactNode;
   onOpen: () => void;
-  onLike: () => void;
 }) {
   return (
     <article className="recipe-card">
@@ -430,14 +460,7 @@ function RecipeCard({
           </div>
         </div>
       </button>
-      <button
-        className={liked ? "favorite active" : "favorite"}
-        aria-label={liked ? "Remove like" : "Like recipe"}
-        onClick={onLike}
-      >
-        <Heart size={17} fill={liked ? "currentColor" : "none"} />
-        <span>{likeCount}</span>
-      </button>
+      {likeControl}
     </article>
   );
 }
@@ -446,13 +469,12 @@ function RecipeDetail({
   recipe,
   view,
   setView,
-  liked,
-  likeCount,
+  likeControl,
   onBack,
-  onLike,
   onSuggest,
   onPhoto,
   visitor,
+  onVisitorChange,
   showSuggest,
   closeSuggest,
   showPhoto,
@@ -461,13 +483,12 @@ function RecipeDetail({
   recipe: Recipe;
   view: View;
   setView: (view: View) => void;
-  liked: boolean;
-  likeCount: number;
+  likeControl: ReactNode;
   onBack: () => void;
-  onLike: () => void;
   onSuggest: () => void;
   onPhoto: () => void;
   visitor: VisitorProfile | null;
+  onVisitorChange: (profile: VisitorProfile | null) => void;
   showSuggest: boolean;
   closeSuggest: () => void;
   showPhoto: boolean;
@@ -482,19 +503,12 @@ function RecipeDetail({
         <div className="brand-mark">
           <Leaf size={18} /> <span>Family Table</span>
         </div>
-        <button
-          className={liked ? "favorite active" : "favorite"}
-          aria-label={liked ? "Remove like" : "Like recipe"}
-          onClick={onLike}
-        >
-          <Heart size={17} fill={liked ? "currentColor" : "none"} />
-          <span>{likeCount}</span>
-        </button>
+        {likeControl}
       </header>
       <div className="detail-wrap">
         <div className="detail-meta">
           <span>{recipe.source.replace(".pdf", "")}</span>
-          <span>Original page {recipe.pdf_page ?? recipe.page}</span>
+          <span>Printed page {recipe.page}{recipe.pdf_page != null && recipe.pdf_page !== recipe.page && ` · PDF page ${recipe.pdf_page}`}</span>
         </div>
         <div className="detail-title-row">
           {getBookCover(recipe.source) && (
@@ -536,10 +550,11 @@ function RecipeDetail({
           </div>
         )}
       </div>
-      {showSuggest && visitor && (
+      {showSuggest && (
         <SuggestCorrectionModal
           recipe={recipe}
           visitor={visitor}
+          onVisitorChange={onVisitorChange}
           onClose={closeSuggest}
         />
       )}
@@ -596,7 +611,7 @@ function Transcription({ recipe }: { recipe: Recipe }) {
   );
 }
 function Scan({ recipe }: { recipe: Recipe }) {
-  const scanUrl = getScanUrl(recipe.id, recipe.source);
+  const scanUrl = getScanUrl(recipe);
 
   return (
     <section className="scan-view">
@@ -611,7 +626,7 @@ function Scan({ recipe }: { recipe: Recipe }) {
           <BookOpen size={36} />
           <h2>Original scan</h2>
           <p>
-            The scan for <strong>{recipe.id}</strong> has not been uploaded yet.
+            The scan for PDF page <strong>{recipe.pdf_page ?? recipe.page}</strong> has not been uploaded yet.
           </p>
         </div>
       )}
@@ -625,7 +640,6 @@ function SignIn({
   onClose: () => void;
   onVisitorSignIn: (profile: VisitorProfile) => void;
 }) {
-  const [showVisitorForm, setShowVisitorForm] = useState(false);
   const [username, setUsername] = useState("");
   const [email, setEmail] = useState("");
 
@@ -636,56 +650,40 @@ function SignIn({
           <X size={18} />
         </button>
         <p className="eyebrow">Optional sign in</p>
-        <h2>Choose how to sign in.</h2>
-        <p>
-          Google sign-in will identify you with your Google account. Or use a
-          temporary visitor identity with no password.
-        </p>
-        <button className="google-button" onClick={onClose}>
-          <span>G</span> Continue with Google
-        </button>
-        <div className="modal-divider">or</div>
-        {!showVisitorForm ? (
-          <button
-            className="visitor-button"
-            onClick={() => setShowVisitorForm(true)}
-          >
-            Continue as a visitor
+        <h2>Sign in as a visitor</h2>
+        <p>Enter a temporary username and email address. No password required.</p>
+        <form
+          onSubmit={(event) => {
+            event.preventDefault();
+            onVisitorSignIn({
+              username: username.trim(),
+              email: email.trim(),
+            });
+          }}
+        >
+          <label>
+            Temporary username
+            <input
+              required
+              value={username}
+              onChange={(event) => setUsername(event.target.value)}
+              placeholder="e.g. Jan Doe"
+            />
+          </label>
+          <label>
+            Email
+            <input
+              required
+              type="email"
+              value={email}
+              onChange={(event) => setEmail(event.target.value)}
+              placeholder="you@example.com"
+            />
+          </label>
+          <button className="submit-button" type="submit">
+            Continue
           </button>
-        ) : (
-          <form
-            onSubmit={(event) => {
-              event.preventDefault();
-              onVisitorSignIn({
-                username: username.trim(),
-                email: email.trim(),
-              });
-            }}
-          >
-            <label>
-              Temporary username
-              <input
-                required
-                value={username}
-                onChange={(event) => setUsername(event.target.value)}
-                placeholder="e.g. Jan Doe"
-              />
-            </label>
-            <label>
-              Email
-              <input
-                required
-                type="email"
-                value={email}
-                onChange={(event) => setEmail(event.target.value)}
-                placeholder="you@example.com"
-              />
-            </label>
-            <button className="submit-button" type="submit">
-              Continue
-            </button>
-          </form>
-        )}
+        </form>
         <p className="fine-print">
           Your temporary visitor identity is saved only in this browser in the
           current frontend scaffold.

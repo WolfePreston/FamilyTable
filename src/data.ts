@@ -24,16 +24,13 @@ const susanBranchScans = import.meta.glob("../pdf_scans/susanBranch/*.pdf", {
   query: "?url",
 }) as Record<string, string>
 
-export function getScanUrl(recipeId: string, source: string) {
+export function getScanUrl({ source, pdf_page, page }: Recipe) {
   const isSusanBranch = source.toLowerCase().includes("susan branch")
   const folder = isSusanBranch ? "susanBranch" : "sunflowerSampler"
   const scans = isSusanBranch ? susanBranchScans : sunflowerScans
 
-  const exactPath = `../pdf_scans/${folder}/${recipeId}.pdf`
-  if (scans[exactPath]) return scans[exactPath]
-
-  // Several recipes can share one source page. In that case the scan uses the
-  // page prefix (for example ss-009-01.pdf) while the recipe is ss-009-02.
-  const pagePrefix = recipeId.split("-").slice(0, 2).join("-")
-  return scans[`../pdf_scans/${folder}/${pagePrefix}-01.pdf`]
+  // Scan filenames follow the PDF page, not the printed page in the recipe ID.
+  const prefix = isSusanBranch ? "sb" : "ss"
+  const scanPage = String(pdf_page ?? page).padStart(3, "0")
+  return scans[`../pdf_scans/${folder}/${prefix}-${scanPage}-01.pdf`]
 }

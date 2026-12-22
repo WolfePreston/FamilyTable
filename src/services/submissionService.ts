@@ -1,9 +1,10 @@
+import { apiUrl } from "./appsScript";
+
 interface BaseSubmission {
   recipeId: string;
   recipeTitle: string;
   cookbook: string;
   submittedBy: string;
-  captchaToken: string;
 }
 
 export interface CorrectionSubmission extends BaseSubmission {
@@ -28,9 +29,6 @@ export interface SubmissionResponse {
 export async function submitToFamilyTable(
   submission: Submission,
 ): Promise<SubmissionResponse> {
-  const apiUrl = import.meta.env.VITE_SUBMISSION_API_URL?.trim() ||
-    "https://script.google.com/macros/s/AKfycbw8irTQRJaM5kX3yXwrfoWexLbaxn7RW9dFUL8_WTK-kqCkhxt7b-Npg77bb6AK0dd2vA/exec";
-
   const body = new URLSearchParams({
     payload: JSON.stringify(submission),
   });

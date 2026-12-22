@@ -1,30 +1,30 @@
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 
-import { Turnstile } from "@marsidev/react-turnstile";
-import type { TurnstileInstance } from "@marsidev/react-turnstile";
-
 import { submitToFamilyTable } from "../services/submissionService";
 
-import type { SubmissionModalProps } from "../types";
+import type { SubmissionModalProps, VisitorProfile } from "../types";
 
-const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim();
+interface CorrectionProps extends Omit<SubmissionModalProps, "visitor"> {
+  visitor: VisitorProfile | null;
+  onVisitorChange: (profile: VisitorProfile | null) => void;
+}
 
 export default function SuggestCorrectionModal({
   recipe,
   visitor,
+  onVisitorChange,
   onClose,
-}: SubmissionModalProps) {
+}: CorrectionProps) {
+  const [username, setUsername] = useState("");
+  const [email, setEmail] = useState("");
   const [suggestedCorrection, setSuggestedCorrection] = useState("");
-  const [captchaToken, setCaptchaToken] = useState("");
-  const verificationPending = Boolean(siteKey) && !captchaToken;
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [confirmation, setConfirmation] = useState("");
   const [error, setError] = useState("");
 
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const turnstileRef = useRef<TurnstileInstance | null>(null);
   const submittingRef = useRef(false);
 
   // Open the modal when the component mounts.
@@ -41,13 +41,14 @@ export default function SuggestCorrectionModal({
 
     if (submittingRef.current) return;
 
-    if (!suggestedCorrection.trim()) {
-      setError("Please describe your suggested correction.");
+    const profile = visitor ?? { username: username.trim(), email: email.trim() };
+    if (!profile.username || !profile.email) {
+      setError("Enter a temporary username and email address.");
       return;
     }
 
-    if (verificationPending) {
-      setError("Please complete the security verification.");
+    if (!suggestedCorrection.trim()) {
+      setError("Please describe your suggested correction.");
       return;
     }
 
@@ -60,12 +61,12 @@ export default function SuggestCorrectionModal({
         recipeId: recipe.id,
         recipeTitle: recipe.title,
         cookbook: recipe.source.replace(/\.pdf$/i, ""),
-        submittedBy: visitor.username,
+        submittedBy: profile.username,
         suggestedCorrection: suggestedCorrection.trim(),
-        captchaToken,
       });
 
       setConfirmation(result.message);
+      if (!visitor) onVisitorChange(profile);
     } catch (err) {
       setError(
         err instanceof Error
@@ -75,8 +76,6 @@ export default function SuggestCorrectionModal({
     } finally {
       setIsSubmitting(false);
       submittingRef.current = false;
-      setCaptchaToken("");
-      turnstileRef.current?.reset();
     }
   }
 
@@ -110,10 +109,28 @@ export default function SuggestCorrectionModal({
         <p>{recipe.title}</p>
         <p>{recipe.source.replace(/\.pdf$/i, "")}</p>
 
-        <div className="visitor-identity">
-          <strong>{visitor.username}</strong>
-          <span>{visitor.email}</span>
-        </div>
+        {visitor && (
+          <div className="visitor-identity correction-visitor">
+            <div>
+              <strong>{visitor.username}</strong>
+              <span>{visitor.email}</span>
+            </div>
+            {!confirmation && (
+              <button
+                type="button"
+                aria-label="Clear visitor details"
+                title="Clear visitor details"
+                disabled={isSubmitting}
+                onClick={() => {
+                  setError("");
+                  onVisitorChange(null);
+                }}
+              >
+                ×
+              </button>
+            )}
+          </div>
+        )}
 
         {confirmation ? (
           <div className="submission-success" role="status">
@@ -127,6 +144,31 @@ export default function SuggestCorrectionModal({
           </div>
         ) : (
           <form onSubmit={handleSubmit}>
+            {!visitor && (
+              <div className="visitor-identity">
+                <label>
+                  Temporary username
+                  <input
+                    autoFocus
+                    required
+                    type="text"
+                    value={username}
+                    disabled={isSubmitting}
+                    onChange={(event) => setUsername(event.target.value)}
+                  />
+                </label>
+                <label>
+                  Email
+                  <input
+                    required
+                    type="email"
+                    value={email}
+                    disabled={isSubmitting}
+                    onChange={(event) => setEmail(event.target.value)}
+                  />
+                </label>
+              </div>
+            )}
             <label>
               What should we correct?
               <textarea
@@ -140,22 +182,6 @@ export default function SuggestCorrectionModal({
               />
             </label>
 
-            {siteKey && (
-              <Turnstile
-                ref={turnstileRef}
-                siteKey={siteKey}
-                onSuccess={(token) => {
-                  setCaptchaToken(token);
-                }}
-                onExpire={() => setCaptchaToken("")}
-                onError={() => {
-                  setCaptchaToken("");
-                  setError("Security verification failed. Please try again.");
-                }}
-                options={{ size: "compact", theme: "light" }}
-              />
-            )}
-
             {error && (
               <p className="submission-error" role="alert">
                 {error}
@@ -164,9 +190,7 @@ export default function SuggestCorrectionModal({
 
             <button
               type="submit"
-              disabled={
-                isSubmitting || !suggestedCorrection.trim() || verificationPending
-              }
+              disabled={isSubmitting || !suggestedCorrection.trim()}
             >
               {isSubmitting ? "Submitting..." : "Send suggestion"}
             </button>

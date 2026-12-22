@@ -16,6 +16,12 @@
   gap: 12px;
   justify-content: space-between;
 }
+.submission-modal .correction-visitor {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+.submission-modal .correction-visitor button,
 .submission-modal .modal-header button {
   background: transparent;
   border: 0;
@@ -34,6 +40,7 @@
   letter-spacing: normal;
   font-size: 14px;
 }
+.submission-modal .visitor-identity input,
 .submission-modal textarea, .submission-modal input[type=file] {
   width: 100%;
   min-width: 0;

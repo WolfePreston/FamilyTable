@@ -1,15 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
 
-import { Turnstile } from "@marsidev/react-turnstile";
-import type { TurnstileInstance } from "@marsidev/react-turnstile";
-
 import { submitToFamilyTable } from "../services/submissionService";
 import { compressImageToBase64 } from "../utils/imageCompression";
 
 import type { SubmissionModalProps } from "../types";
-
-const siteKey = import.meta.env.VITE_TURNSTILE_SITE_KEY?.trim();
 
 export default function SubmitPhotoModal({
   recipe,
@@ -22,15 +17,11 @@ export default function SubmitPhotoModal({
   const [caption, setCaption] = useState("");
   const [consent, setConsent] = useState(false);
 
-  const [captchaToken, setCaptchaToken] = useState("");
-  const verificationPending = Boolean(siteKey) && !captchaToken;
-
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [confirmation, setConfirmation] = useState("");
   const [error, setError] = useState("");
 
   const dialogRef = useRef<HTMLDialogElement>(null);
-  const turnstileRef = useRef<TurnstileInstance>(null);
   const submittingRef = useRef(false);
 
   // Open the modal when the component mounts.
@@ -70,11 +61,6 @@ export default function SubmitPhotoModal({
       return;
     }
 
-    if (verificationPending) {
-      setError("Please complete the security verification.");
-      return;
-    }
-
     submittingRef.current = true;
     setIsSubmitting(true);
 
@@ -90,7 +76,6 @@ export default function SubmitPhotoModal({
         caption: caption.trim(),
         consent,
         imageBase64,
-        captchaToken,
       });
 
       setConfirmation(result.message);
@@ -103,8 +88,6 @@ export default function SubmitPhotoModal({
     } finally {
       setIsSubmitting(false);
       submittingRef.current = false;
-      setCaptchaToken("");
-      turnstileRef.current?.reset();
     }
   }
 
@@ -175,53 +158,13 @@ export default function SubmitPhotoModal({
               </label>
             </div>
 
-            <label>
-              Caption (optional)
-              <textarea
-                value={caption}
-                maxLength={1000}
-                disabled={isSubmitting}
-                placeholder="Tell us about your creation..."
-                onChange={(event) => setCaption(event.target.value)}
-              />
-            </label>
-
-            <label className="consent-checkbox">
-              <input
-                type="checkbox"
-                checked={consent}
-                disabled={isSubmitting}
-                onChange={(event) => setConsent(event.target.checked)}
-              />
-              I agree to have my photo displayed on Family Table.
-            </label>
-
-            {siteKey && (
-              <Turnstile
-                ref={turnstileRef}
-                siteKey={siteKey}
-                onSuccess={(token) => {
-                  setCaptchaToken(token);
-                }}
-                onExpire={() => setCaptchaToken("")}
-                onError={() => {
-                  setCaptchaToken("");
-                  setError("Security verification failed. Please try again.");
-                }}
-                options={{ size: "compact", theme: "light" }}
-              />
-            )}
-
             {error && (
               <p className="submission-error" role="alert">
                 {error}
               </p>
             )}
 
-            <button
-              type="submit"
-              disabled={isSubmitting || !photo || !consent || verificationPending}
-            >
+            <button type="submit" disabled={isSubmitting || !photo || !consent}>
               {isSubmitting ? "Submitting..." : "Submit photo"}
             </button>
 
