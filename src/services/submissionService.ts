@@ -14,7 +14,6 @@ export interface CorrectionSubmission extends BaseSubmission {
 
 export interface PhotoSubmission extends BaseSubmission {
   submissionType: "photo";
-  caption: string;
   consent: boolean;
   imageBase64: string;
 }

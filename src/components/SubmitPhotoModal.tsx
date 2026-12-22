@@ -14,9 +14,6 @@ export default function SubmitPhotoModal({
   const [photo, setPhoto] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
 
-  const [caption, setCaption] = useState("");
-  const [consent, setConsent] = useState(false);
-
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [confirmation, setConfirmation] = useState("");
   const [error, setError] = useState("");
@@ -56,11 +53,6 @@ export default function SubmitPhotoModal({
       return;
     }
 
-    if (!consent) {
-      setError("Please agree to the photo submission terms.");
-      return;
-    }
-
     submittingRef.current = true;
     setIsSubmitting(true);
 
@@ -73,8 +65,7 @@ export default function SubmitPhotoModal({
         recipeTitle: recipe.title,
         cookbook: recipe.source.replace(/\.pdf$/i, ""),
         submittedBy: visitor.username,
-        caption: caption.trim(),
-        consent,
+        consent: true,
         imageBase64,
       });
 
@@ -164,13 +155,13 @@ export default function SubmitPhotoModal({
               </p>
             )}
 
-            <button type="submit" disabled={isSubmitting || !photo || !consent}>
+            <p id="photo-terms" className="submission-disclaimer">
+              By submitting, you agree that Family Table may display your photo after review.
+            </p>
+            <button type="submit" aria-describedby="photo-terms" disabled={isSubmitting || !photo}>
               {isSubmitting ? "Submitting..." : "Submit photo"}
             </button>
 
-            <p className="submission-disclaimer">
-              Your photo will be reviewed before being published.
-            </p>
           </form>
         )}
       </div>
